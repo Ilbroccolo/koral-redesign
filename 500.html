@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>500 — Errore temporaneo | KORAL</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html"><span class="dot-logo"></span>Koral</a>
+    <nav class="nav-links" aria-label="Principale">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="servizi-creativi.html">Servizi</a>
+      <a class="nav-link" href="progetti.html">Progetti</a>
+      <a class="nav-link" href="listino.html">Listino</a>
+      <a class="nav-link" href="configura.html">Configura</a>
+      <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-btn" onclick="toggleTheme()" title="Cambia tema Light / Dark AAA" aria-label="Cambia tema">☾</button>
+      <button class="nav-cta" onclick="openWaModal()">✦ Scrivici su WhatsApp</button>
+      <button class="nav-burger" onclick="toggleMobileMenu()" aria-label="Apri menu">☰</button>
+    </div>
+  </div>
+  <div id="mobileDrawer" class="mobile-drawer">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="servizi-creativi.html">Servizi</a>
+    <a class="nav-link" href="progetti.html">Progetti</a>
+    <a class="nav-link" href="listino.html">Listino</a>
+    <a class="nav-link" href="configura.html">Configura</a>
+    <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+  </div>
+</header>
+<main>
+
+<section class="status-box reveal">
+  <span class="pill-tag">ERRORE 500 · PROBLEMA TEMPORANEO</span>
+  <h1>Qualcosa non ha funzionato da parte nostra.</h1>
+  <p class="lead" style="text-align:center;">Il server ha avuto un rallentamento momentaneo. Ricarica la pagina tra pochi secondi oppure scrivici su WhatsApp: ti rispondiamo subito.</p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px;">
+    <a class="btn btn-coral" href="index.html">Ricarica / Homepage</a>
+    <button class="btn btn-outline" onclick="openWaModal()">Scrivici su WhatsApp</button>
+  </div>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

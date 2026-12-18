@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foto, video e siti web per chi ci mette la faccia | KORAL</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html"><span class="dot-logo"></span>Koral</a>
+    <nav class="nav-links" aria-label="Principale">
+      <a class="nav-link active" href="index.html">Home</a>
+      <a class="nav-link" href="servizi-creativi.html">Servizi</a>
+      <a class="nav-link" href="progetti.html">Progetti</a>
+      <a class="nav-link" href="listino.html">Listino</a>
+      <a class="nav-link" href="configura.html">Configura</a>
+      <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-btn" onclick="toggleTheme()" title="Cambia tema Light / Dark AAA" aria-label="Cambia tema">☾</button>
+      <button class="nav-cta" onclick="openWaModal()">✦ Scrivici su WhatsApp</button>
+      <button class="nav-burger" onclick="toggleMobileMenu()" aria-label="Apri menu">☰</button>
+    </div>
+  </div>
+  <div id="mobileDrawer" class="mobile-drawer">
+    <a class="nav-link active" href="index.html">Home</a>
+    <a class="nav-link" href="servizi-creativi.html">Servizi</a>
+    <a class="nav-link" href="progetti.html">Progetti</a>
+    <a class="nav-link" href="listino.html">Listino</a>
+    <a class="nav-link" href="configura.html">Configura</a>
+    <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+  </div>
+</header>
+<main>
+
+<section class="section hero-band">
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <span class="pill-tag">Livorno · Operativi in tutto il Centro-Nord Italia</span>
+      <h1>Foto, video e siti web per chi ci mette la faccia.</h1>
+      <p class="lead">Lavori direttamente con noi due e il nostro team, non con un account manager e quattro freelance a caso. Prezzi chiari IVA inclusa, zero caroselli frenetici e consegna in 7–10 giorni.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-coral" href="configura.html">✦ Configura il preventivo</a>
+        <a class="btn btn-dark" href="progetti.html">Guarda i progetti reali →</a>
+        <a class="btn btn-outline" href="call-conoscitiva.html">Call 15 min</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-box"><strong>14+ clienti</strong><span>Zero progetti finti o interni</span></div>
+        <div class="stat-box"><strong>7–10 giorni</strong><span>Consegna chiara e garantita</span></div>
+        <div class="stat-box"><strong>100% IVA incl.</strong><span>Sai subito quanto spendi</span></div>
+      </div>
+    </div>
+    <div class="hero-photo reveal delay-1">
+      <img src="assets/hero-studio.jpg" alt="Ilaria e Federico al lavoro nello studio Koral in Toscana" />
+    </div>
+  </div>
+</section>
+
+<section id="team" class="section band-warm">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">CHI C'È DIETRO KORAL · PERSONE VERE</span>
+        <h2>Due aziende reali, un team completo che ci mette la faccia.</h2>
+      </div>
+      <p class="lead" style="max-width:480px;">Nessun commerciale e nessuna catena di freelance anonimi: parli sempre con i fondatori e lavori con un team stabile di 5 persone.</p>
+    </div>
+
+    <div class="founders-grid">
+      <article class="founder-card reveal">
+        <div class="founder-photo">
+          <img src="assets/team/ilaria.webp" alt="Ilaria Lippi — Fondatrice Koral, Fotografia e Video" />
+        </div>
+        <div class="founder-info">
+          <span class="pill-tag">Foto, Video &amp; Direzione Visiva</span>
+          <h3 style="font-size:24px;">Ilaria Lippi</h3>
+          <span style="font-size:12.5px;color:var(--text-muted);font-weight:500;">Fondatrice · Titolare Atelier Fotografico</span>
+          <p class="price-desc">Cura gli shooting, i ritratti, gli ambienti e i video: ti mette a tuo agio davanti all'obiettivo anche se odi farti fotografare e costruisce un'immagine coerente su sito e social.</p>
+          <a class="btn btn-outline" style="margin-top:4px;" href="https://wa.me/393772258608?text=Ciao%20Ilaria%20di%20Koral" target="_blank">Scrivi a Ilaria →</a>
+        </div>
+      </article>
+
+      <article class="founder-card reveal delay-1">
+        <div class="founder-photo">
+          <img src="assets/team/federico.webp" alt="Federico Boggia — Fondatore Koral, Siti Web e Tecnologia" />
+        </div>
+        <div class="founder-info">
+          <span class="pill-tag" style="background:rgba(37,99,235,.09);color:var(--brand-blue);border-color:rgba(37,99,235,.22);">Siti Web, Shop &amp; Tecnologia</span>
+          <h3 style="font-size:24px;">Federico Boggia</h3>
+          <span style="font-size:12.5px;color:var(--text-muted);font-weight:500;">Fondatore · CEO Binatomy S.r.l.</span>
+          <p class="price-desc">Progetta sito, e-commerce e struttura SEO/AI su misura: caricamento istantaneo, dati strutturati puliti e un pannello semplice per cambiare i contenuti in totale autonomia.</p>
+          <a class="btn btn-outline" style="margin-top:4px;" href="https://wa.me/393519790746?text=Ciao%20Federico%20di%20Koral" target="_blank">Scrivi a Federico →</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="team-subhead reveal">
+      <div>
+        <span class="eyebrow" style="margin-bottom:4px;">IL TEAM CHE CI AFFIANCA SU OGNI PROGETTO</span>
+        <h3>Chi scatta, chi monta, chi disegna e chi scrive con noi</h3>
+      </div>
+      <span class="pill-neutral">5 professionisti · 1 unico referente</span>
+    </div>
+
+    <div class="team-grid">
+      <div class="member-card reveal">
+        <div class="member-photo"><img src="assets/team/francesco.webp" alt="Francesco — Sviluppo & Design" /></div>
+        <div>
+          <strong style="font-size:16px;display:block;">Francesco</strong>
+          <span style="font-size:12px;color:var(--brand-coral);font-weight:600;">Sviluppo Web &amp; UX</span>
+          <p style="font-size:12px;color:var(--text-secondary);margin-top:4px;">Cura l'architettura, la velocità e i dettagli di interfaccia dei siti e degli shop.</p>
+        </div>
+      </div>
+      <div class="member-card reveal delay-1">
+        <div class="member-photo"><img src="assets/team/manuel.webp" alt="Manuel — Video & Post-produzione" /></div>
+        <div>
+          <strong style="font-size:16px;display:block;">Manuel</strong>
+          <span style="font-size:12px;color:var(--brand-amber);font-weight:600;">Riprese Video &amp; Montaggio</span>
+          <p style="font-size:12px;color:var(--text-secondary);margin-top:4px;">Trasforma gli shooting in video aziendali, interviste e reel pronti per i social.</p>
+        </div>
+      </div>
+      <div class="member-card reveal delay-2">
+        <div class="member-photo"><img src="assets/team/elisa.webp" alt="Elisa — Fotografia & Contenuti" /></div>
+        <div>
+          <strong style="font-size:16px;display:block;">Elisa</strong>
+          <span style="font-size:12px;color:var(--brand-green);font-weight:600;">Fotografia &amp; Copywriting</span>
+          <p style="font-size:12px;color:var(--text-secondary);margin-top:4px;">Affianca gli shooting in studio/sede e cura testi chiari che parlano ai tuoi clienti.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">PORTFOLIO CLIENTI REALI · TUTTO IN UNA PAGINA</span>
+        <h2>Progetti veri (clicca per aprire brief, foto e sito live).</h2>
+      </div>
+      <div class="seg-toggle">
+        <button class="seg-btn filter-btn active" onclick="filterProjects('all', this)">Tutti (6)</button>
+        <button class="seg-btn filter-btn" onclick="filterProjects('foto-sito', this)">Foto + Sito</button>
+        <button class="seg-btn filter-btn" onclick="filterProjects('video-foto', this)">Video + Foto</button>
+        <button class="seg-btn filter-btn" onclick="filterProjects('foto', this)">Foto</button>
+      </div>
+    </div>
+
+    <div class="proj-featured reveal">
+      <div class="proj-featured-img" onclick="openProjectPopup(0)">
+        <img src="assets/proj-londi.jpg" alt="Londi Arredamenti — Caso studio in evidenza" />
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;align-items:flex-start;">
+        <span class="pill-tag">CASO STUDIO IN EVIDENZA · FOTO + VIDEO + SITO LIVE</span>
+        <h3 style="font-size:28px;letter-spacing:-.03em;">Londi Arredamenti · Fauglia (PI)</h3>
+        <p class="price-desc"><strong>Cosa ci è stato richiesto:</strong> rinnovare tutta l'immagine fotografica dello showroom, ritrarre il team e lanciare un sito veloce pensato per portare prenotazioni di appuntamento in negozio.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <span class="pill-neutral">✓ 45 foto showroom &amp; team</span>
+          <span class="pill-neutral">✓ Video 60s + 3 reel</span>
+          <span class="pill-neutral">✓ Sito web live in 14 gg</span>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+          <button class="btn btn-coral" onclick="openProjectPopup(0)">Apri caso studio completo →</button>
+          <a class="btn btn-outline" href="https://londiarredamenti.it" target="_blank">Visita il sito live ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-3">
+    <article class="card-dashed proj-card reveal" data-cat="foto-sito" onclick="openProjectPopup(0)">
+      <div class="proj-thumb"><img src="assets/proj-londi.jpg" alt="Londi Arredamenti" /></div>
+      <span class="price-label">Foto · Video · Sito live</span>
+      <h3>Londi Arredamenti</h3>
+      <p class="price-desc">Showroom Fauglia + nuovo sito per prenotare appuntamenti.</p>
+      <span class="proj-open">Apri caso studio in popup →</span>
+    </article>
+    <article class="card-dashed proj-card reveal" data-cat="foto-sito" onclick="openProjectPopup(1)">
+      <div class="proj-thumb"><img src="assets/proj-hotel.jpg" alt="Hotel Massimo" /></div>
+      <span class="price-label">Foto · Sito live</span>
+      <h3>Hotel Massimo</h3>
+      <p class="price-desc">Foto ambienti fronte mare + sito veloce per prenotazioni dirette.</p>
+      <span class="proj-open">Apri caso studio in popup →</span>
+    </article>
+    <article class="card-dashed proj-card reveal" data-cat="video-foto" onclick="openProjectPopup(2)">
+      <div class="proj-thumb"><img src="assets/proj-watch.jpg" alt="Orologi Calamai" /></div>
+      <span class="price-label">Video · Foto prodotto</span>
+      <h3>Orologi Calamai</h3>
+      <p class="price-desc">Video storytelling + still life macro per catalogo e-commerce.</p>
+      <span class="proj-open">Apri caso studio in popup →</span>
+    </article>
+    <article class="card-dashed proj-card reveal" data-cat="foto" onclick="openProjectPopup(3)">
+      <div class="proj-thumb"><img src="assets/proj-hotel.jpg" alt="Agriturismo Sottotono" /></div>
+      <span class="price-label">Fotografia</span>
+      <h3>Agriturismo Sottotono</h3>
+      <p class="price-desc">Servizio completo camere, cucina e atmosfera colline pisane.</p>
+      <span class="proj-open">Apri caso studio in popup →</span>
+    </article>
+    <article class="card-dashed proj-card reveal" data-cat="video-foto" onclick="openProjectPopup(4)">
+      <div class="proj-thumb"><img src="assets/proj-londi.jpg" alt="Le Mura 85" /></div>
+      <span class="price-label">Video · Foto ambienti</span>
+      <h3>Le Mura 85</h3>
+      <p class="price-desc">Video presentazione spazi + scatti per sito e social.</p>
+      <span class="proj-open">Apri caso studio in popup →</span>
+    </article>
+    <article class="card-dashed proj-card reveal" data-cat="video-foto" onclick="openProjectPopup(5)">
+      <div class="proj-thumb"><img src="assets/proj-watch.jpg" alt="Versilia Watersport" /></div>
+      <span class="price-label">Video · Foto azione</span>
+      <h3>Versilia Watersport</h3>
+      <p class="price-desc">Reel dinamici + foto in mare per la stagione estiva.</p>
+      <span class="proj-open">Apri caso studio in popup →</span>
+    </article></div>
+  </div>
+</section>
+
+<section class="section band-warm">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">COME LAVORIAMO</span>
+        <h2>Tutto in un unico posto, senza giri di parole.</h2>
+      </div>
+      <a class="btn btn-outline" href="servizi-creativi.html">Esplora tutti i servizi →</a>
+    </div>
+    <div class="bento reveal">
+      <div class="bento-col">
+        <a class="bento-card" href="servizi-creativi.html" style="min-height:360px;">
+          <div class="bento-card-head"><h3>Servizi<br/>creativi</h3><span>↗</span></div>
+          <svg width="220" height="110" viewBox="0 0 240 130" fill="none" style="margin:0 auto;opacity:.65;">
+            <ellipse cx="120" cy="24" rx="88" ry="18" stroke="currentColor" stroke-width="1"/>
+            <ellipse cx="120" cy="44" rx="88" ry="18" stroke="currentColor" stroke-width="1"/>
+            <ellipse cx="120" cy="64" rx="88" ry="18" stroke="currentColor" stroke-width="1"/>
+            <ellipse cx="120" cy="84" rx="88" ry="18" stroke="currentColor" stroke-width="1"/>
+            <ellipse cx="120" cy="104" rx="88" ry="18" stroke="currentColor" stroke-width="1"/>
+          </svg>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="pill-tag">Fotografia</span><span class="pill-tag">Video &amp; Reel</span><span class="pill-tag">Siti Web</span>
+          </div>
+        </a>
+        <div class="bento-card">
+          <h3 style="font-size:17px;">Il tuo studio di fiducia in Centro-Nord Italia</h3>
+          <p style="font-size:12.5px;color:var(--text-muted);">Livorno (sede) · Pisa · Firenze · Bologna · Genova · Perugia</p>
+        </div>
+      </div>
+      <div class="bento-col">
+        <div class="bento-top-row">
+          <a class="bento-card" href="call-conoscitiva.html" style="min-height:190px;">
+            <div class="bento-card-head"><h3>Call conoscitiva<br/>di 15 minuti</h3><span>↗</span></div>
+            <p class="price-desc">Parli direttamente con Ilaria o Federico, zero commerciali e preventivo bloccato in 24h.</p>
+          </a>
+          <a class="bento-card" href="configura.html" style="min-height:190px;">
+            <div class="bento-card-head"><h3>Preventivo chiaro<br/>IVA inclusa</h3><span>↗</span></div>
+            <p class="price-desc">Configura online in 60 secondi con sconto combo −10% e rottamazione −€244.</p>
+          </a>
+        </div>
+        <div class="bento-dark">
+          <div>
+            <h3>Semplifichiamo la tua immagine aziendale.</h3>
+            <p style="font-size:13.5px;color:#A3A3A8;margin-top:16px;">Ti consegniamo foto, video e sito web pronti all'uso:</p>
+            <span class="inline-pill-white">senza pagare agenzie gonfiate o 4 freelance diversi</span>
+          </div>
+          <svg width="220" height="200" viewBox="0 0 260 240" fill="none" style="margin:0 auto;">
+            <path d="M130 24 L210 70 L210 162 L130 208 L50 162 L50 70 Z" stroke="#FFFFFF" stroke-width="1.4"/>
+            <path d="M130 24 L130 116 L210 70" stroke="#FFFFFF" stroke-width="1.2"/>
+            <path d="M130 116 L50 70" stroke="#FFFFFF" stroke-width="1.2"/>
+            <path d="M130 116 L130 208" stroke="#FFFFFF" stroke-width="1.2"/>
+            <path d="M130 62 L176 88 L176 142 L130 168 L84 142 L84 88 Z" stroke="#E85D4A" stroke-width="1.2"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">LISTINO PREZZI TRASPARENTE</span>
+        <h2>Prezzi chiari, IVA già inclusa.</h2>
+      </div>
+      <div class="seg-toggle" role="group" aria-label="Scegli visualizzazione IVA">
+  <button class="seg-btn seg-iva-incl active" onclick="setIva(true)">IVA inclusa</button>
+  <button class="seg-btn seg-iva-escl" onclick="setIva(false)">IVA esclusa <span class="seg-badge">-22%</span></button>
+</div>
+    </div>
+    <div class="pricing-grid">
+  <div class="card-dashed price-card reveal">
+    <div class="price-top"><span class="price-label">Fotografia</span></div>
+    <div class="price-val" data-net="390">€476</div>
+    <p class="price-desc">Shooting 1 ora · 15–20 foto finite, pronte per sito e social.</p>
+    <ul class="price-feats">
+      <li>2h: <span data-net="490">€598</span> · 4h: <span data-net="690">€842</span></li>
+      <li>Giornata 8h: <span data-net="1290">€1.574</span></li>
+      <li>Post-produzione inclusa</li>
+      <li>Trasferta inclusa entro 1h</li>
+    </ul>
+    <a class="btn btn-outline btn-full" href="configura.html?servizio=foto">✦ Configura foto</a>
+  </div>
+  <div class="card-featured price-card reveal delay-1">
+    <div class="price-top"><span class="price-label">Sito Web Completo</span><span class="badge-glass">Più scelto</span></div>
+    <div class="price-val" data-net="2490">€3.038</div>
+    <p class="price-desc">Struttura su misura, blog, SEO/AI e pannello gestione autonomo.</p>
+    <ul class="price-feats">
+      <li>1° anno canone Kontent incluso</li>
+      <li>Dal 2° anno <span data-net="39">€48</span>/mese</li>
+      <li>Dati strutturati Google &amp; AI</li>
+      <li>Sconto rottamazione −<span data-net="200">€244</span></li>
+    </ul>
+    <a class="btn btn-coral btn-full" href="configura.html?servizio=sito">✦ Configura sito</a>
+  </div>
+  <div class="card-dashed price-card reveal delay-2">
+    <div class="price-top"><span class="price-label">Video &amp; Reel</span></div>
+    <div class="price-val" data-net="350">€427</div>
+    <p class="price-desc">Pacchetto Personal 1–3 video montati, pronti per sito e social.</p>
+    <ul class="price-feats">
+      <li>Business (5–8 video): <span data-net="490">€598</span></li>
+      <li>Giornata PRO+ (8h): <span data-net="1290">€1.574</span></li>
+      <li>Tagli verticali 9:16 e 16:9</li>
+      <li>Piano annuale: 2 mesi gratis</li>
+    </ul>
+    <a class="btn btn-outline btn-full" href="configura.html?servizio=video">✦ Configura video</a>
+  </div>
+  <div class="card-dashed price-card reveal delay-3">
+    <div class="price-top"><span class="price-label">E-commerce</span></div>
+    <div class="price-val" data-net="4990">€6.088</div>
+    <p class="price-desc">Shop completo Kommerce: schede prodotto, carrello, spedizioni.</p>
+    <ul class="price-feats">
+      <li>1° anno canone Kommerce incluso</li>
+      <li>Dal 2° anno <span data-net="49">€60</span>/mese</li>
+      <li>Pagamenti e spedizioni integrati</li>
+      <li>Sconto rottamazione −<span data-net="200">€244</span></li>
+    </ul>
+    <a class="btn btn-outline btn-full" href="configura.html?servizio=shop">✦ Configura shop</a>
+  </div>
+</div>
+  </div>
+</section>
+
+<section class="section-sm band-coral">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;" class="reveal">
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <span class="eyebrow" style="margin:0;">RISULTATI VERIFICABILI · ZERO AUTOREFERENZIALITÀ</span>
+        <h2>Non crederci sulla parola: cerca i nostri clienti.</h2>
+        <p class="price-desc">Non ti chiediamo di giudicarci dal nostro sito: cerca su Google o sulle AI i settori delle aziende che ci hanno pagato. Operiamo in tutto il <strong>Centro-Nord Italia</strong> per foto e video (trasferta inclusa entro 1h da Livorno) e in tutta Italia per siti web.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-outline" target="_blank" href="https://www.google.com/search?q=showroom+arredamenti+Fauglia">Google: showroom arredamenti Fauglia ↗</a>
+          <a class="btn btn-outline" target="_blank" href="https://www.google.com/search?q=hotel+fronte+mare+Livorno">Google: hotel fronte mare Livorno ↗</a>
+        </div>
+      </div>
+      <svg width="100%" viewBox="0 0 420 210" fill="none">
+        <rect width="420" height="210" rx="16" fill="var(--bg-page)" stroke="var(--border-subtle)"/>
+        <path d="M55 72 C95 52, 185 45, 275 62 C325 72, 355 104, 340 144 C325 178, 275 196, 220 186 C168 176, 128 148, 92 118 C68 98, 52 88, 55 72 Z" fill="var(--bg-warm)" stroke="var(--border-subtle)" stroke-width="2"/>
+        <circle cx="172" cy="128" r="54" fill="#E85D4A" fill-opacity="0.12" stroke="#E85D4A" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+        <circle cx="172" cy="128" r="8" fill="#E85D4A"/>
+        <circle cx="172" cy="128" r="3" fill="#FFFFFF"/>
+        <circle cx="192" cy="112" r="5" fill="#121214"/>
+        <circle cx="242" cy="96" r="4" fill="#7C7A74"/>
+        <circle cx="122" cy="86" r="4" fill="#7C7A74"/>
+        <circle cx="288" cy="146" r="4" fill="#7C7A74"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="reveal" style="margin-bottom:24px;">Domande frequenti</h2>
+    <div class="faq-list reveal">
+      <div class="faq-item open">
+        <button class="faq-trigger" aria-expanded="true">
+          <span class="faq-q">I prezzi nel listino sono già IVA inclusa?</span>
+          <span class="faq-a">Sì, di default mostriamo tutti i prezzi IVA inclusa così sai subito a colpo d'occhio quanto spendi davvero. Puoi comunque passare a IVA esclusa con un click dal toggle.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Dove venite per foto e video?</span>
+          <span class="faq-a">Abbiamo sede a Livorno e la trasferta è inclusa entro 1 ora di guida (Pisa, Lucca, Viareggio, Firenze). Lavoriamo in tutto il Centro-Nord Italia (Toscana, Liguria, Emilia-Romagna, Umbria).</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Come funziona il canone dal 2° anno per il sito?</span>
+          <span class="faq-a">Il primo anno è sempre incluso nel prezzo del sito. Dal secondo anno il canone Base è €48/mese IVA incl. (o €60/mese per e-commerce), senza vincoli nascosti.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<div class="container" style="padding-top:32px;">
+  <div class="nex-wrap reveal">
+    <div class="spotlight-cta">
+      <h2>Trasforma la tua immagine in clienti.</h2>
+      <p>Foto, video e sito web costruiti insieme a te, con prezzi trasparenti IVA inclusa e consegna in 7–10 giorni.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px;">
+        <a class="btn btn-coral" href="configura.html">✦ Configura il preventivo</a>
+        <a class="btn btn-white" href="call-conoscitiva.html">Prenota call 15 min →</a>
+      </div>
+    </div>
+    <footer class="floating-footer">
+      <div class="ff-top">
+        <div style="max-width:340px;display:flex;flex-direction:column;gap:10px;">
+          <strong style="font-size:19px;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:8px;"><span style="width:9px;height:9px;border-radius:50%;background:var(--brand-coral);display:inline-block;"></span>Koral</strong>
+          <p style="font-size:13px;color:var(--text-secondary);">Foto, video e siti web per professionisti e PMI del Centro-Nord Italia — tutto in un unico studio a Livorno.</p>
+        </div>
+        <div class="ff-cols">
+          <div class="ff-col">
+            <strong>Servizi</strong>
+            <a href="servizi-creativi.html#foto">Fotografia</a>
+            <a href="servizi-creativi.html#video">Video &amp; Reel</a>
+            <a href="servizi-creativi.html#siti">Siti Web &amp; E-commerce</a>
+            <a href="configura.html">Configuratore</a>
+          </div>
+          <div class="ff-col">
+            <strong>Esplora</strong>
+            <a href="index.html#team">Il Team</a>
+            <a href="progetti.html">Progetti (Single-Page)</a>
+            <a href="listino.html">Listino IVA inclusa</a>
+            <a href="call-conoscitiva.html">Call conoscitiva 15 min</a>
+          </div>
+          <div class="ff-col">
+            <strong>Stati &amp; Supporto</strong>
+            <a href="401.html">401 · Area Clienti</a>
+            <a href="404.html">404 · Pagina non trovata</a>
+            <a href="500.html">500 · Errore temporaneo</a>
+            <button style="text-align:left;color:var(--brand-coral);font-weight:600;" onclick="openWaModal()">WhatsApp diretto →</button>
+          </div>
+        </div>
+      </div>
+      <div class="ff-bot">
+        <span>© 2026 Koral · Binatomy S.r.l. · Via della Bastia 85, 57122 Livorno (LI)</span>
+        <span>Light &amp; Dark AAA Pass · Full-Width Editorial System</span>
+      </div>
+    </footer>
+    <div class="watermark" aria-hidden="true">KORAL</div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
