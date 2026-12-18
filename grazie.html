@@ -2,14 +2,14 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Grazie! Richiesta ricevuta | KORAL</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261218c" />
 </head>
 <body>
 <header class="nav">
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html"><span class="dot-logo"></span>Koral</a>
+    <a class="nav-brand" href="index.html">Koral</a>
     <nav class="nav-links" aria-label="Principale">
       <a class="nav-link" href="index.html">Home</a>
       <a class="nav-link" href="servizi-creativi.html">Servizi</a>
@@ -19,9 +19,9 @@
       <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
     </nav>
     <div class="nav-actions">
-      <button class="theme-btn" onclick="toggleTheme()" title="Cambia tema Light / Dark AAA" aria-label="Cambia tema">☾</button>
+      <button class="theme-btn" onclick="toggleTheme()" title="Tema Light / Dark" aria-label="Cambia tema">☾</button>
       <button class="nav-cta" onclick="openWaModal()">✦ Scrivici su WhatsApp</button>
-      <button class="nav-burger" onclick="toggleMobileMenu()" aria-label="Apri menu">☰</button>
+      <button class="nav-burger" onclick="toggleMobileMenu()" aria-label="Menu">☰</button>
     </div>
   </div>
   <div id="mobileDrawer" class="mobile-drawer">
@@ -31,22 +31,23 @@
     <a class="nav-link" href="listino.html">Listino</a>
     <a class="nav-link" href="configura.html">Configura</a>
     <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+    <button class="btn btn-dark btn-full" style="margin-top:8px;" onclick="toggleMobileMenu();openWaModal()">✦ Scrivici su WhatsApp</button>
   </div>
 </header>
 <main>
 
 <section class="status-box reveal">
-  <span class="pill-tag">RICHIESTA RICEVUTA · TUTTO OK</span>
+  <span class="kicker">Richiesta ricevuta</span>
   <h1>Grazie! Abbiamo ricevuto la tua richiesta.</h1>
-  <p class="lead" style="text-align:center;">Ti abbiamo inviato una copia riepilogativa. Entro 24 ore lavorative Ilaria o Federico ti rispondono personalmente per fissare i prossimi passi senza impegno.</p>
+  <p class="lead" style="text-align:center;">Ti abbiamo inviato una copia riepilogativa. Entro 24 ore lavorative Ilaria o Federico ti rispondono personalmente.</p>
   <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px;">
-    <a class="btn btn-coral" href="progetti.html">Nel frattempo guarda i progetti →</a>
-    <a class="btn btn-outline" href="index.html">Torna alla Homepage</a><button class="btn btn-outline" onclick="openWaModal()">Hai urgenza? WhatsApp</button>
+    <a class="btn btn-dark" href="progetti.html">Nel frattempo guarda i progetti →</a>
+    <a class="btn btn-outline" href="index.html">Homepage</a><button class="btn btn-outline" onclick="openWaModal()">WhatsApp</button>
   </div>
 </section>
 
 </main>
 
-<script src="app.js"></script>
+<script src="app.js?v=20261218c"></script>
 </body>
 </html>

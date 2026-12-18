@@ -2,14 +2,14 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Configura il tuo Preventivo | KORAL</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261218c" />
 </head>
 <body>
 <header class="nav">
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html"><span class="dot-logo"></span>Koral</a>
+    <a class="nav-brand" href="index.html">Koral</a>
     <nav class="nav-links" aria-label="Principale">
       <a class="nav-link" href="index.html">Home</a>
       <a class="nav-link" href="servizi-creativi.html">Servizi</a>
@@ -19,9 +19,9 @@
       <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
     </nav>
     <div class="nav-actions">
-      <button class="theme-btn" onclick="toggleTheme()" title="Cambia tema Light / Dark AAA" aria-label="Cambia tema">☾</button>
+      <button class="theme-btn" onclick="toggleTheme()" title="Tema Light / Dark" aria-label="Cambia tema">☾</button>
       <button class="nav-cta" onclick="openWaModal()">✦ Scrivici su WhatsApp</button>
-      <button class="nav-burger" onclick="toggleMobileMenu()" aria-label="Apri menu">☰</button>
+      <button class="nav-burger" onclick="toggleMobileMenu()" aria-label="Menu">☰</button>
     </div>
   </div>
   <div id="mobileDrawer" class="mobile-drawer">
@@ -31,6 +31,7 @@
     <a class="nav-link" href="listino.html">Listino</a>
     <a class="nav-link active" href="configura.html">Configura</a>
     <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+    <button class="btn btn-dark btn-full" style="margin-top:8px;" onclick="toggleMobileMenu();openWaModal()">✦ Scrivici su WhatsApp</button>
   </div>
 </header>
 <main>
@@ -39,9 +40,8 @@
   <div class="container">
     <div class="section-head reveal">
       <div>
-        <span class="eyebrow">CONFIGURATORE PREVENTIVO LIVE</span>
-        <h1>Configura il tuo preventivo su misura.</h1>
-        <p class="lead" style="margin-top:8px;">Scegli i servizi che ti servono: il totale si aggiorna in tempo reale senza errori di calcolo, con sconto combo −10% e rottamazione −€244 inclusi.</p>
+        <h1>Configura il tuo preventivo</h1>
+        <p class="lead" style="margin-top:8px;">Scegli i servizi: totale live senza errori, sconto combo −10% e rottamazione −€244 inclusi.</p>
       </div>
       <div class="seg-toggle" role="group" aria-label="Scegli visualizzazione IVA">
   <button class="seg-btn seg-iva-incl active" onclick="setIva(true)">IVA inclusa</button>
@@ -51,7 +51,7 @@
     <div class="cfg-layout">
       <div>
         <div class="cfg-step reveal">
-          <div class="cfg-step-title"><span class="pill-tag">01</span> Fotografia</div>
+          <div class="cfg-step-title">01 · Fotografia</div>
           <div class="cfg-options">
             <button class="cfg-opt" onclick="selectCfg('foto', 0, this)"><strong>Nessuna</strong><span class="cfg-opt-sub">Salta questo servizio</span><span class="cfg-opt-price">€0</span></button>
             <button class="cfg-opt selected" onclick="selectCfg('foto', 390, this)"><strong>Entry · 1 ora</strong><span class="cfg-opt-sub">15–20 foto finite</span><span class="cfg-opt-price" data-net="390" data-iva-label="true">€476 IVA incl.</span></button>
@@ -59,7 +59,7 @@
           </div>
         </div>
         <div class="cfg-step reveal delay-1">
-          <div class="cfg-step-title"><span class="pill-tag">02</span> Video &amp; Reel</div>
+          <div class="cfg-step-title">02 · Video &amp; Reel</div>
           <div class="cfg-options">
             <button class="cfg-opt" onclick="selectCfg('video', 0, this)"><strong>Nessuno</strong><span class="cfg-opt-sub">Salta questo servizio</span><span class="cfg-opt-price">€0</span></button>
             <button class="cfg-opt selected" onclick="selectCfg('video', 350, this)"><strong>Personal · 1–3 video</strong><span class="cfg-opt-sub">Riprese + montaggio</span><span class="cfg-opt-price" data-net="350" data-iva-label="true">€427 IVA incl.</span></button>
@@ -67,7 +67,7 @@
           </div>
         </div>
         <div class="cfg-step reveal delay-2">
-          <div class="cfg-step-title"><span class="pill-tag">03</span> Sito Web o E-commerce</div>
+          <div class="cfg-step-title">03 · Sito Web o E-commerce</div>
           <div class="cfg-options">
             <button class="cfg-opt" onclick="selectCfg('sito', 0, this)"><strong>Nessuno</strong><span class="cfg-opt-sub">Solo foto/video</span><span class="cfg-opt-price">€0</span></button>
             <button class="cfg-opt selected" onclick="selectCfg('sito', 2490, this)"><strong>Sito Web Completo</strong><span class="cfg-opt-sub">Su misura + 1° anno</span><span class="cfg-opt-price" data-net="2490" data-iva-label="true">€3.038 IVA incl.</span></button>
@@ -75,7 +75,7 @@
           </div>
         </div>
         <div class="cfg-step reveal delay-3">
-          <div class="cfg-step-title"><span class="pill-tag">04</span> Extra &amp; Sconti</div>
+          <div class="cfg-step-title">04 · Extra &amp; Sconti</div>
           <div class="cfg-options" style="grid-template-columns:repeat(2,1fr);">
             <button class="cfg-opt selected" onclick="toggleRottama(this)"><strong>Rottamazione vecchio sito</strong><span class="cfg-opt-sub">Hai già un sito da sostituire</span><span class="cfg-opt-price">−<span data-net="200">€244</span></span></button>
             <button class="cfg-opt selected" onclick="selectCfg('trasferta', cfgState.trasferta === 0 ? 190 : 0, this)"><strong>Trasferta fuori 1h da Livorno</strong><span class="cfg-opt-sub">Click per alternare Inclusa / +1–2h</span><span class="cfg-opt-price">Inclusa / +<span data-net="190">€232</span></span></button>
@@ -83,7 +83,7 @@
         </div>
       </div>
       <aside class="cfg-summary reveal">
-        <span class="eyebrow" style="margin:0;">RIEPILOGO IN TEMPO REALE</span>
+        <span class="kicker" style="margin:0;">Riepilogo in tempo reale</span>
         <h3>Il tuo preventivo</h3>
         <div id="cfgLines" style="display:flex;flex-direction:column;gap:8px;"></div>
         <div class="cfg-total">
@@ -91,7 +91,7 @@
           <strong id="cfgTotalVal">€3.607</strong>
         </div>
         <p style="font-size:11.5px;color:var(--text-muted);">Somma esatta riga per riga, nessun costo nascosto.</p>
-        <a id="cfgWaSend" class="btn btn-coral btn-full" href="#" target="_blank">✦ Invia preventivo su WhatsApp</a>
+        <a id="cfgWaSend" class="btn btn-dark btn-full" href="#" target="_blank">✦ Invia preventivo su WhatsApp</a>
         <a class="btn btn-outline btn-full" href="grazie.html">Salva e ricevi copia via Email →</a>
       </aside>
     </div>
@@ -99,20 +99,20 @@
 </section>
 
 </main>
-<div class="container" style="padding-top:32px;">
+<div class="container" style="padding-top:24px;">
   <div class="nex-wrap reveal">
     <div class="spotlight-cta">
       <h2>Trasforma la tua immagine in clienti.</h2>
       <p>Foto, video e sito web costruiti insieme a te, con prezzi trasparenti IVA inclusa e consegna in 7–10 giorni.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px;">
-        <a class="btn btn-coral" href="configura.html">✦ Configura il preventivo</a>
-        <a class="btn btn-white" href="call-conoscitiva.html">Prenota call 15 min →</a>
+        <a class="btn btn-white" href="configura.html">✦ Configura il preventivo</a>
+        <a class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.22);" href="call-conoscitiva.html">Prenota call 15 min →</a>
       </div>
     </div>
     <footer class="floating-footer">
       <div class="ff-top">
-        <div style="max-width:340px;display:flex;flex-direction:column;gap:10px;">
-          <strong style="font-size:19px;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:8px;"><span style="width:9px;height:9px;border-radius:50%;background:var(--brand-coral);display:inline-block;"></span>Koral</strong>
+        <div style="max-width:320px;display:flex;flex-direction:column;gap:10px;">
+          <strong style="font-size:18px;letter-spacing:-.02em;">Koral</strong>
           <p style="font-size:13px;color:var(--text-secondary);">Foto, video e siti web per professionisti e PMI del Centro-Nord Italia — tutto in un unico studio a Livorno.</p>
         </div>
         <div class="ff-cols">
@@ -128,25 +128,25 @@
             <a href="index.html#team">Il Team</a>
             <a href="progetti.html">Progetti (Single-Page)</a>
             <a href="listino.html">Listino IVA inclusa</a>
-            <a href="call-conoscitiva.html">Call conoscitiva 15 min</a>
+            <a href="call-conoscitiva.html">Call 15 min</a>
           </div>
           <div class="ff-col">
-            <strong>Stati &amp; Supporto</strong>
+            <strong>Supporto &amp; Link</strong>
             <a href="401.html">401 · Area Clienti</a>
-            <a href="404.html">404 · Pagina non trovata</a>
-            <a href="500.html">500 · Errore temporaneo</a>
-            <button style="text-align:left;color:var(--brand-coral);font-weight:600;" onclick="openWaModal()">WhatsApp diretto →</button>
+            <a href="404.html">404 · Non trovata</a>
+            <a href="500.html">500 · Errore server</a>
+            <a href="https://koral.li/" target="_blank">Sito attuale koral.li ↗</a>
           </div>
         </div>
       </div>
       <div class="ff-bot">
         <span>© 2026 Koral · Binatomy S.r.l. · Via della Bastia 85, 57122 Livorno (LI)</span>
-        <span>Light &amp; Dark AAA Pass · Full-Width Editorial System</span>
+        <button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="font-weight:600;color:var(--text-primary);">Torna su ↑</button>
       </div>
     </footer>
     <div class="watermark" aria-hidden="true">KORAL</div>
   </div>
 </div>
-<script src="app.js"></script>
+<script src="app.js?v=20261218c"></script>
 </body>
 </html>
