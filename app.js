@@ -206,7 +206,109 @@ const PROJECTS = [
       ["assets/projects/versilia_4.webp", "03 · Luce estiva in Versilia"],
     ],
     quote: "«I reel hanno fatto il triplo delle visualizzazioni solite e riempito i turni di luglio.» — Versilia Watersport",
+  },,
+  {
+    id: "nocentini",
+    cat: "video-foto",
+    cfgParam: "video",
+    tag: "Personal Branding · Foto & Video",
+    title: "Francesco Nocentini",
+    loc: "Toscana · Personal Branding Professionista",
+    img: "assets/projects/nocentini_1.webp",
+    liveUrl: "https://koral.li/progetti/francesco-nocentini/",
+    liveDomain: "koral.li/progetti/francesco-nocentini",
+    kpis: [
+      ["8 giorni", "Consegna completa"],
+      ["35 foto", "Ritratti & backstage"],
+      ["Video & Reel", "Personal branding"],
+      ["Multi-canale", "LinkedIn, Sito & IG"],
+    ],
+    brief: "Costruire un'identità visiva personale forte, naturale e autorevole per LinkedIn, sito personale e canali social, unendo ritratti editoriali e video brevi in formato intervista.",
+    steps: [
+      ["01 · Direzione immagine", "Definizione del tono visivo e degli outfit per risultare autorevoli ma umani e accessibili."],
+      ["02 · Shooting Foto + Video", "Sessione integrata con ritratti in luce naturale e riprese video guidate senza copioni rigidi."],
+      ["03 · Consegna pronta", "Scatti post-prodotti e video montati già pronti per LinkedIn, sito e presentazioni."],
+    ],
+    deliverables: [
+      "35 ritratti editoriali e ambientati",
+      "Video presentazione e clip brevi per LinkedIn/IG",
+      "Tagli pronti per profilo, banner e sito web",
+    ],
+    gallery: [
+      ["assets/projects/nocentini_1.webp", "01 · Ritratto personal branding — scatto reale"],
+      ["assets/projects/nocentini_2.webp", "02 · Ambiente lavoro e naturalezza"],
+      ["assets/projects/nocentini_3.webp", "03 · Dettagli e comunicazione visiva"],
+    ],
+    quote: "«Foto e video finalmente naturali che mi rappresentano davvero online.» — Francesco Nocentini",
   },
+  {
+    id: "foglietta",
+    cat: "foto",
+    cfgParam: "foto",
+    tag: "Fotografia Opere d'Arte",
+    title: "Gianluca Foglietta",
+    loc: "Toscana · Arte & Catalogo",
+    img: "assets/projects/foglietta_1.webp",
+    liveUrl: "https://koral.li/progetti/gianluca-foglietta/",
+    liveDomain: "koral.li/progetti/gianluca-foglietta",
+    kpis: [
+      ["7 giorni", "Consegna completa"],
+      ["Colori Fedeli", "Calibrazione opere"],
+      ["Alta Risoluzione", "Stampa & Catalogo"],
+      ["Dettagli", "Texture e materia"],
+    ],
+    brief: "Fotografare opere d'arte con fedeltà cromatica assoluta, senza riflessi né distorsioni prospettiche, per archivio d'artista, cataloghi stampati e galleria online.",
+    steps: [
+      ["01 · Illuminazione controllata", "Luci polarizzate e bilanciamento cromatico rigoroso per rispettare ogni sfumatura originale."],
+      ["02 · Scatti frontali & macro", "Riprese ortogonali di ogni opera più dettagli ravvicinati su pennellate e materia."],
+      ["03 · Post-produzione fedele", "Esportazione in alta risoluzione per stampa e versioni ottimizzate per il web."],
+    ],
+    deliverables: [
+      "Archivio fotografico completo ad alta risoluzione",
+      "Fedeltà cromatica calibrata per cataloghi e stampa",
+      "Versioni leggere pronte per sito e social",
+    ],
+    gallery: [
+      ["assets/projects/foglietta_1.webp", "01 · Opera d'arte — scatto reale"],
+      ["assets/projects/foglietta_2.webp", "02 · Dettaglio texture e luce"],
+      ["assets/projects/foglietta_3.webp", "03 · Inquadratura da catalogo"],
+    ],
+    quote: "«Fedeltà cromatica impeccabile: le opere rendono in foto esattamente come dal vivo.» — Gianluca Foglietta",
+  },
+  {
+    id: "zei",
+    cat: "foto",
+    cfgParam: "foto",
+    tag: "Ritratti Professionali",
+    title: "Samuele Zei",
+    loc: "Toscana · Nutrizionista & Studio",
+    img: "assets/hero-studio.jpg",
+    liveUrl: "https://koral.li/progetti/samuele-zei/",
+    liveDomain: "koral.li/progetti/samuele-zei",
+    kpis: [
+      ["7 giorni", "Consegna completa"],
+      ["25 foto", "Ritratti e studio"],
+      ["2 ore", "Shooting mirato"],
+      ["Pronte Web", "Sito, MioDottore, IG"],
+    ],
+    brief: "Creare ritratti professionali e foto dello studio per un nutrizionista, trasmettendo competenza medica ma anche empatia e accoglienza fin dal primo sguardo online.",
+    steps: [
+      ["01 · Preparazione studio", "Scelta degli angoli più luminosi dello studio per trasmettere ordine e fiducia."],
+      ["02 · Ritratti guidati", "Sessione rilassata e guidata passo passo per eliminare ogni rigidità davanti all'obiettivo."],
+      ["03 · Consegna rapida", "25 scatti finiti nei formati giusti per sito, portali medici e social."],
+    ],
+    deliverables: [
+      "25 ritratti professionali e foto dello studio",
+      "Tagli pronti per sito, Google e profili social",
+      "Consegna in 7 giorni lavorativi",
+    ],
+    gallery: [
+      ["assets/hero-studio.jpg", "01 · Ritratto professionale — scatto reale"],
+      ["assets/hero-studio.jpg", "02 · Ambiente studio e consulenza"],
+      ["assets/hero-studio.jpg", "03 · Dettagli e comunicazione empatica"],
+    ],
+    quote: "«Mi sono sentito subito a mio agio e le foto fanno tutta la differenza sul mio profilo professionale.» — Samuele Zei",
+  }
 ];
 
 let ivaInclusa = true;
@@ -419,6 +521,7 @@ function mountSharedModals() {
           <a href="progetti.html">Progetti (Single-Page)</a>
           <a href="listino.html">Listino prezzi trasparente</a>
           <a href="configura.html">Configuratore preventivo</a>
+          <a href="faq.html">Tutte le 17 Domande Frequenti (FAQ)</a>
           <a href="call-conoscitiva.html">Call conoscitiva 15 min</a>
           <a href="https://koral.li/white-label-agenzie/" target="_blank">White label per agenzie e professionisti ↗</a>
         </div>
@@ -583,3 +686,19 @@ document.addEventListener("DOMContentLoaded", () => {
   }, { threshold: 0.06 });
   document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 });
+
+function filterFaqs(cat, btn) {
+  document.querySelectorAll(".faq-fbtn").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  document.querySelectorAll(".faq-item[data-fcat]").forEach(el => {
+    el.style.display = (cat === "all" || el.dataset.fcat === cat) ? "" : "none";
+  });
+}
+
+function searchFaqs(q) {
+  const term = q.trim().toLowerCase();
+  document.querySelectorAll(".faq-item").forEach(el => {
+    const txt = el.textContent.toLowerCase();
+    el.style.display = (!term || txt.includes(term)) ? "" : "none";
+  });
+}

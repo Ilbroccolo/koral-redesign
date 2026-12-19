@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Foto, video e siti web per chi ci mette la faccia | KORAL</title>
-  <link rel="stylesheet" href="styles.css?v=20261219c" />
+  <link rel="stylesheet" href="styles.css?v=20261219d" />
 </head>
 <body>
 <header class="nav">
@@ -16,6 +16,7 @@
       <a class="nav-link" href="progetti.html">Progetti</a>
       <a class="nav-link" href="listino.html">Listino</a>
       <a class="nav-link" href="configura.html">Configura</a>
+      <a class="nav-link" href="faq.html">FAQ</a>
       <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
     </nav>
     <div class="nav-actions">
@@ -30,7 +31,8 @@
     <a class="nav-link" href="progetti.html">Progetti</a>
     <a class="nav-link" href="listino.html">Listino</a>
     <a class="nav-link" href="configura.html">Configura</a>
-    <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+    <a class="nav-link" href="faq.html">FAQ</a>
+      <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
     <button class="btn btn-dark btn-full" style="margin-top:8px;" onclick="toggleMobileMenu();openWaModal()">✦ Scrivici su WhatsApp</button>
   </div>
 </header>
@@ -177,7 +179,7 @@
         <p class="lead" style="margin-top:6px;">Solo clienti esterni. Clicca una scheda per aprire il caso studio completo senza cambiare pagina.</p>
       </div>
       <div class="seg-toggle">
-        <button class="seg-btn filter-btn active" onclick="filterProjects('all', this)">Tutti (6)</button>
+        <button class="seg-btn filter-btn active" onclick="filterProjects('all', this)">Tutti (9)</button>
         <button class="seg-btn filter-btn" onclick="filterProjects('foto-sito', this)">Foto + Sito</button>
         <button class="seg-btn filter-btn" onclick="filterProjects('video-foto', this)">Video + Foto</button>
         <button class="seg-btn filter-btn" onclick="filterProjects('foto', this)">Foto</button>
@@ -225,7 +227,29 @@
       <h3>Versilia Watersport</h3>
       <p class="price-desc">Reel dinamici + foto d'azione per la stagione estiva.</p>
       <span class="proj-open">Apri caso studio →</span>
-    </article></div>
+    </article>
+    <article class="card-dashed proj-card reveal" data-cat="video-foto" onclick="openProjectPopup(6)">
+      <div class="proj-thumb"><img src="assets/projects/nocentini_1.webp" alt="Francesco Nocentini" loading="lazy" /></div>
+      <span class="price-label">Personal Branding · Foto &amp; Video</span>
+      <h3>Francesco Nocentini</h3>
+      <p class="price-desc">Ritratti editoriali e video intervista per LinkedIn e sito.</p>
+      <span class="proj-open">Apri caso studio →</span>
+    </article>
+    <article class="card-dashed proj-card reveal" data-cat="foto" onclick="openProjectPopup(7)">
+      <div class="proj-thumb"><img src="assets/projects/foglietta_1.webp" alt="Gianluca Foglietta" loading="lazy" /></div>
+      <span class="price-label">Fotografia Opere d'Arte</span>
+      <h3>Gianluca Foglietta</h3>
+      <p class="price-desc">Archivio opere d'arte ad alta fedeltà cromatica per catalogo.</p>
+      <span class="proj-open">Apri caso studio →</span>
+    </article>
+    <article class="card-dashed proj-card reveal" data-cat="foto" onclick="openProjectPopup(8)">
+      <div class="proj-thumb"><img src="assets/hero-studio.jpg" alt="Samuele Zei" loading="lazy" /></div>
+      <span class="price-label">Ritratti Professionali</span>
+      <h3>Samuele Zei</h3>
+      <p class="price-desc">Ritratti naturali e foto studio per professionista nutrizionista.</p>
+      <span class="proj-open">Apri caso studio →</span>
+    </article>
+    </div>
   </div>
 </section>
 
@@ -408,6 +432,6 @@
     <div class="watermark" aria-hidden="true">KORAL</div>
   </div>
 </div>
-<script src="app.js?v=20261219c"></script>
+<script src="app.js?v=20261219d"></script>
 </body>
 </html>

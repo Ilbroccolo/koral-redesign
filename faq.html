@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Tutte le Domande Frequenti (FAQ) | KORAL</title>
+  <link rel="stylesheet" href="styles.css?v=20261219d" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">Koral</a>
+    <nav class="nav-links" aria-label="Principale">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="servizi-creativi.html">Servizi</a>
+      <a class="nav-link" href="progetti.html">Progetti</a>
+      <a class="nav-link" href="listino.html">Listino</a>
+      <a class="nav-link" href="configura.html">Configura</a>
+      <a class="nav-link active" href="faq.html">FAQ</a>
+      <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-btn" onclick="toggleTheme()" title="Tema Light / Dark" aria-label="Cambia tema">☾</button>
+      <button class="nav-cta" onclick="openWaModal()">✦ Scrivici su WhatsApp</button>
+      <button class="nav-burger" onclick="toggleMobileMenu()" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div id="mobileDrawer" class="mobile-drawer">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="servizi-creativi.html">Servizi</a>
+    <a class="nav-link" href="progetti.html">Progetti</a>
+    <a class="nav-link" href="listino.html">Listino</a>
+    <a class="nav-link" href="configura.html">Configura</a>
+    <a class="nav-link active" href="faq.html">FAQ</a>
+      <a class="nav-link" href="call-conoscitiva.html">Call 15 min</a>
+    <button class="btn btn-dark btn-full" style="margin-top:8px;" onclick="toggleMobileMenu();openWaModal()">✦ Scrivici su WhatsApp</button>
+  </div>
+</header>
+<main>
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker">Tutte le risposte in chiaro · 17 domande reali</span>
+        <h1>Domande frequenti</h1>
+        <p class="lead" style="margin-top:8px;">Tutto quello che ci chiedono prima di iniziare uno shooting, un video o un sito web. Nessuna sorpresa.</p>
+      </div>
+      <div class="seg-toggle">
+        <button class="seg-btn faq-fbtn active" onclick="filterFaqs('all', this)">Tutte (17)</button>
+        <button class="seg-btn faq-fbtn" onclick="filterFaqs('shooting', this)">Foto &amp; Video</button>
+        <button class="seg-btn faq-fbtn" onclick="filterFaqs('prezzi', this)">Prezzi &amp; Sconti</button>
+        <button class="seg-btn faq-fbtn" onclick="filterFaqs('siti', this)">Siti &amp; Social</button>
+        <button class="seg-btn faq-fbtn" onclick="filterFaqs('logistica', this)">Tempi &amp; Zone</button>
+      </div>
+    </div>
+
+    <div style="margin-bottom:24px;max-width:460px;">
+      <input id="faqSearch" class="input" type="search" placeholder="Cerca una domanda (es. IVA, sconti, tempi, video)..." oninput="searchFaqs(this.value)" />
+    </div>
+
+    <div class="faq-list reveal">
+      <div class="faq-item open" data-fcat="shooting">
+        <button class="faq-trigger" aria-expanded="true">
+          <span class="faq-q">Non sono fotogenico/a: come funziona?</span>
+          <span class="faq-a">È la cosa che ci sentiamo dire più spesso, e non è un problema: ti guidiamo noi posa per posa e lavoriamo negli orari più tranquilli, senza clienti che guardano. Nella prima mezz&#x27;ora ci si scioglie: da lì in poi le foto vengono da sole.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item open" data-fcat="shooting">
+        <button class="faq-trigger" aria-expanded="true">
+          <span class="faq-q">Devo preparare qualcosa prima dello shooting?</span>
+          <span class="faq-a">Ti mandiamo una checklist semplice qualche giorno prima: cosa mettere in ordine nello studio, quali strumenti del tuo lavoro tenere a portata, come vestirsi. Niente di complicato, ma con mezz&#x27;ora di preparazione le foto cambiano davvero.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="shooting">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Quanto dura lo shooting?</span>
+          <span class="faq-a">A un libero professionista di solito basta un&#x27;ora: i ritratti, qualche scatto mentre lavori e lo studio. Con 2 ore si aggiungono collaboratori, prodotti e più ambienti.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="shooting">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Servono modelli o modelle?</span>
+          <span class="faq-a">Nella maggior parte dei casi no: i protagonisti migliori siete tu e chi lavora con te, perché sono le facce che le persone ritrovano quando ti incontrano. Se per un progetto specifico serve una modella professionista possiamo organizzarla, con il suo costo a parte.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="prezzi">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Qual è la spesa minima per iniziare?</span>
+          <span class="faq-a">Lo shooting video personal a 350 € + IVA (1-3 video girati in una sessione di 1-2 ore) e lo shooting foto entry da 1 ora a 390 € + IVA (15-20 foto lavorate e postprodotte). Sono pensati proprio per chi vuole partire con poco e vedere il risultato. Il sito parte da 2.490 € + IVA.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="prezzi">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Ci sono sconti?</span>
+          <span class="faq-a">Sì, tre. Se metti foto e video nello stesso progetto, nel configuratore si sblocca lo sconto combinato: −10% su tutti e due. Se hai già un sito e lo rifai con noi c&#x27;è la rottamazione, che toglie 200 €. E se hai già lavorato con noi c&#x27;è il passaparola: per ogni persona che ci presenti accumuli un 10% sul tuo prossimo lavoro, e lei parte con il 5% sul suo primo. Il passaparola si somma agli sconti del configuratore ma non alla rottamazione: in quel caso si sceglie la formula più conveniente, e te lo diciamo noi. Qualunque sconto tu abbia, dillo quando ci chiedi il preventivo, non dopo.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="logistica">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">In quanto tempo ho il materiale?</span>
+          <span class="faq-a">Foto ritoccate in 7-10 giorni lavorativi dallo shooting, reel e video in 1-2 settimane, un sito completo in 3-6 settimane. Le date le concordiamo prima di partire e se una scadenza non è realistica te lo diciamo subito.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="logistica">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Venite anche fuori Livorno?</span>
+          <span class="faq-a">Sì: la trasferta è inclusa entro 1 ora di guida da Livorno, quindi Livorno, Pisa, Cecina, Rosignano, Collesalvetti e Lucca sono sempre coperte. Oltre si aggiunge un supplemento (190 € tra 1 e 2 ore, 390 € tra 2 e 3 ore), sempre + IVA.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="prezzi">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Come si paga?</span>
+          <span class="faq-a">Acconto del 30% alla conferma, che serve a bloccare le date in calendario, e saldo alla consegna. Sui progetti più grandi possiamo concordare più rate. Tutti i prezzi sono + IVA e sono quelli che vedi nel listino.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="prezzi">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Quanto costa il sito, e cosa comprende?</span>
+          <span class="faq-a">Il prezzo non è per le pagine: è per la consulenza che c&#x27;è dietro. Lavoriamo con te sul posizionamento, scriviamo noi i testi e le guide partendo da una chiacchierata, e diamo valore alla tua immagine con le foto e i video giusti. Il sito su Kontent, la nostra piattaforma, costa 2.490 € + IVA: fino a 10 pagine, con il blog e il pannello per gestirlo da te, disegnato sulla tua immagine. L’e-commerce su Kommerce costa 4.990 € + IVA, con il negozio e 10 pagine di sito. Si possono prendere anche da soli; se le foto e i video li giriamo noi, il sito nasce già con il materiale giusto. Il primo anno di canone è incluso. Dal secondo il Base costa 39 € al mese il sito e 49 € al mese l’e-commerce, con la licenza d’uso della piattaforma, dominio, hosting, SSL, backup e aggiornamenti; il Care aggiunge un’ora al mese di lavoro SEO e AEO. Le modifiche fuori canone partono da 40 € l’ora + IVA.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="logistica">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Le foto le posso usare dove voglio?</span>
+          <span class="faq-a">Sì, senza limiti di tempo e su tutti i canali: social, sito, Google, volantini, vetrina, campagne. Te le consegniamo in alta risoluzione più i tagli già pronti per social e web.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="siti">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Mi servono video per i miei social: fate anche quello?</span>
+          <span class="faq-a">Sì: riprese e montaggio li facciamo noi. In una sessione giriamo i verticali per Instagram e TikTok e, se ti serve, il video di presentazione per il sito. Si parte da 350 € + IVA e si gira dove lavori: a Livorno, a Pisa e sulla costa la trasferta è compresa entro un&#x27;ora di guida.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="shooting">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Quanti video escono da una sessione di riprese?</span>
+          <span class="faq-a">Dipende da quanto dura: 1-3 video con la personal, che è una sessione di 1-2 ore, 5-8 con la business da 4-5 ore, dodici e oltre con la PRO+, che è una giornata intera. La sessione di ripresa è sempre una sola: si gira tutto di fila e il montaggio viene dopo.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="shooting">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">I reel li consegnate montati e sottotitolati?</span>
+          <span class="faq-a">Sì, montaggio e sottotitoli sono dentro il prezzo della sessione. Te li diamo nei formati giusti: verticale per i social, orizzontale per il sito. Arrivano in una o due settimane dalle riprese, pronti da pubblicare.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="shooting">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Posso fare foto e video nella stessa giornata?</span>
+          <span class="faq-a">Sì, ed è la scelta che conviene: lo studio lo sistemi una volta sola e nel configuratore foto e video insieme valgono −10%. Di solito si parte dalle foto e si gira subito dopo, con tutto già a posto.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="siti">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Gestite anche i miei social?</span>
+          <span class="faq-a">No, e lo diciamo subito: noi produciamo foto, video e siti web. Pubblicare, rispondere ai messaggi e seguire il piano editoriale resta a te o a chi ti segue sui social. Se hai già un social media manager, gli consegniamo il materiale pronto.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+      <div class="faq-item" data-fcat="siti">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-q">Con il telefono o con l&#x27;AI non faccio la stessa cosa?</span>
+          <span class="faq-a">Per il quotidiano il telefono va benissimo. Ma la foto che ti presenta a chi non ti conosce ancora è un&#x27;altra cosa: luce, ordine, dettagli, e soprattutto il tuo studio vero. L&#x27;AI non sa come sono fatte le tue mani al lavoro, la tua scrivania, i tuoi strumenti: le persone quella differenza la sentono.</span>
+          <span class="faq-icon">+</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="card-dashed reveal" style="margin-top:36px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+      <div>
+        <h3>Hai un dubbio che non è in questa lista?</h3>
+        <p class="price-desc" style="margin-top:4px;">Scrivici direttamente su WhatsApp o prenota una call di 15 minuti senza impegno.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button class="btn btn-dark" onclick="openWaModal()">✦ Scrivici su WhatsApp</button>
+        <a class="btn btn-outline" href="call-conoscitiva.html">Prenota call 15 min →</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="container" style="padding-top:24px;">
+  <div class="nex-wrap reveal">
+    <div class="spotlight-cta">
+      <h2>Trasforma la tua immagine in clienti.</h2>
+      <p>Foto, video e sito web costruiti insieme a te, con prezzi trasparenti IVA inclusa e consegna in 7–10 giorni.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px;">
+        <a class="btn btn-white" href="configura.html">✦ Configura il preventivo</a>
+        <a class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.22);" href="call-conoscitiva.html">Prenota call 15 min →</a>
+      </div>
+    </div>
+    <footer class="floating-footer">
+      <div class="ff-top" style="align-items:flex-start;">
+        <div style="max-width:340px;display:flex;flex-direction:column;gap:8px;">
+          <strong style="font-size:18px;letter-spacing:-.02em;">KORAL</strong>
+          <p style="font-size:13px;color:var(--text-secondary);line-height:1.55;">Foto, video e siti web in Toscana, Liguria, Emilia-Romagna e Umbria.</p>
+          <p style="font-size:11.5px;color:var(--text-muted);line-height:1.55;margin-top:4px;">BINATOMY S.R.L. · P.IVA 02071300491 · REA LI-232932<br/>Via della Bastia 85, 57122 Livorno (LI) · binatomy@pec.it</p>
+        </div>
+        <div class="ff-cols">
+          <div class="ff-col">
+            <strong>Servizi</strong>
+            <a href="servizi-creativi.html#foto">Fotografia</a>
+            <a href="servizi-creativi.html#video">Video e reel</a>
+            <a href="servizi-creativi.html#siti">Siti web</a>
+            <a href="configura.html">Configuratore</a>
+          </div>
+          <div class="ff-col">
+            <strong>Studio</strong>
+            <a href="progetti.html">Progetti</a>
+            <a href="index.html#team">Team</a>
+            <a href="listino.html">Listino</a>
+            <button style="text-align:left;color:var(--text-primary);font-weight:600;" onclick="openLinksModal()">Tutti i link e risorse →</button>
+          </div>
+          <div class="ff-col">
+            <strong>Contatti</strong>
+            <button style="text-align:left;color:var(--text-primary);font-weight:600;" onclick="openWaModal()">WhatsApp diretto</button>
+            <a href="mailto:koral@binatomy.com">koral@binatomy.com</a>
+            <a href="tel:+393519790746">+39 351 979 0746</a>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+della+Bastia+85,+57122+Livorno+LI" target="_blank">Studio Livorno (9–18) ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="ff-bot">
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+          <span>© 2026 Koral Studio</span>
+          <a href="https://koral.li/privacy-policy.html" target="_blank">Privacy</a>
+          <a href="https://koral.li/cookie-policy.html" target="_blank">Cookie</a>
+          <a href="https://koral.li/termini-condizioni.html" target="_blank">Termini</a>
+          <span>Un brand <a href="https://binatomy.com/" target="_blank" style="text-decoration:underline;">Binatomy</a> · Partner <a href="https://bink4.me/agency" target="_blank" style="text-decoration:underline;">Bink</a></span>
+        </div>
+        <div style="display:flex;gap:14px;align-items:center;">
+          <button onclick="openLinksModal()" style="font-weight:500;color:var(--text-secondary);">Mappa link</button>
+          <button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="font-weight:600;color:var(--text-primary);">Torna su ↑</button>
+        </div>
+      </div>
+    </footer>
+    <div class="watermark" aria-hidden="true">KORAL</div>
+  </div>
+</div>
+
+<script src="app.js?v=20261219d"></script>
+</body>
+</html>
