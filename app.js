@@ -389,9 +389,10 @@ function openProjectPopup(index) {
     .map(d => `<li style="padding:10px 12px;border-radius:10px;background:var(--bg-subtle);border:1px solid var(--border-subtle);font-size:12.5px;">${d}</li>`)
     .join("");
 
-  document.getElementById("pmGallery").innerHTML = p.gallery
-    .map(([src, cap]) => `<div class="pm-gal-card"><img src="${src}" alt="${cap}" loading="lazy" /><span>${cap}</span></div>`)
-    .join("");
+  const galHtml = p.gallery.map(([src, cap]) => `<div class="pm-gal-card"><img src="${src}" alt="${cap}" loading="lazy" /><span>${cap}</span></div>`).join("");
+  document.getElementById("pmGallery").innerHTML = galHtml;
+  const ovGal = document.getElementById("pmOverviewGallery");
+  if (ovGal) ovGal.innerHTML = galHtml;
 
   const previewWrap = document.getElementById("pmPreviewWrap");
   if (p.liveUrl) {
@@ -454,6 +455,12 @@ function selectCfg(group, netVal, btn) {
   cfgState[group] = netVal;
   btn.closest(".cfg-options").querySelectorAll(".cfg-opt").forEach(o => o.classList.remove("selected"));
   btn.classList.add("selected");
+  recalcConfigurator();
+}
+
+function toggleTrasferta(btn) {
+  cfgState.trasferta = cfgState.trasferta === 0 ? 190 : 0;
+  btn.classList.toggle("selected", cfgState.trasferta > 0);
   recalcConfigurator();
 }
 
@@ -613,6 +620,7 @@ function mountSharedModals() {
       </div>
 
       <div class="pm-panel active" data-panel="overview">
+        <div id="pmOverviewGallery" class="pm-gallery"></div>
         <div class="modal-brief">
           <span class="kicker">01 · Cosa ci è stato richiesto</span>
           <p id="pmBrief" style="font-size:13.5px;color:var(--text-secondary);line-height:1.65;"></p>
