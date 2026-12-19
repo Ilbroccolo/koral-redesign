@@ -327,6 +327,11 @@ function closeModals() {
   document.body.style.overflow = "";
 }
 
+function openLinksModal() {
+  const m = document.getElementById("linksModal");
+  if (m) { m.classList.add("open"); document.body.style.overflow = "hidden"; }
+}
+
 function openWaModal() {
   const m = document.getElementById("waModal");
   if (m) { m.classList.add("open"); document.body.style.overflow = "hidden"; }
@@ -395,6 +400,62 @@ function mountSharedModals() {
   const wrap = document.createElement("div");
   wrap.innerHTML = `
   <button id="toTopBtn" class="to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Torna su">↑</button>
+
+  
+  <div id="linksModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Tutti i link e le risorse Koral">
+    <div class="modal-box">
+      <div class="modal-top">
+        <div>
+          <span class="kicker">Mappa completa</span>
+          <h3 style="font-size:22px;">Tutti i link, risorse e social</h3>
+        </div>
+        <button class="modal-close" onclick="closeModals()" aria-label="Chiudi">×</button>
+      </div>
+      <div class="grid-2" style="gap:16px;">
+        <div class="card-dashed" style="display:flex;flex-direction:column;gap:8px;font-size:13px;">
+          <strong>Servizi &amp; Pagine</strong>
+          <a href="index.html">Homepage</a>
+          <a href="servizi-creativi.html">Servizi creativi (Foto, Video, Siti)</a>
+          <a href="progetti.html">Progetti (Single-Page)</a>
+          <a href="listino.html">Listino prezzi trasparente</a>
+          <a href="configura.html">Configuratore preventivo</a>
+          <a href="call-conoscitiva.html">Call conoscitiva 15 min</a>
+          <a href="https://koral.li/white-label-agenzie/" target="_blank">White label per agenzie e professionisti ↗</a>
+        </div>
+        <div class="card-dashed" style="display:flex;flex-direction:column;gap:8px;font-size:13px;">
+          <strong>Risorse, Promo &amp; Zone</strong>
+          <a href="https://koral.li/blog.php" target="_blank">Blog ↗</a>
+          <a href="https://koral.li/porta-un-amico.html" target="_blank">Porta un amico: il passaparola ↗</a>
+          <a href="https://koral.li/rottama-il-tuo-sito.html" target="_blank">Rottama il tuo sito: 200 € di sconto ↗</a>
+          <a href="https://koral.li/questionario.html" target="_blank">Questionario di orientamento ↗</a>
+          <a href="https://koral.li/questionario-clienti.html" target="_blank">Questionario per clienti ↗</a>
+          <a href="https://koral.li/livorno.html" target="_blank">Studio creativo a Livorno ↗</a>
+          <a href="https://koral.li/pisa.html" target="_blank">Studio creativo a Pisa ↗</a>
+        </div>
+        <div class="card-dashed" style="display:flex;flex-direction:column;gap:8px;font-size:13px;">
+          <strong>Contatti, Studio &amp; Social</strong>
+          <a href="mailto:koral@binatomy.com">koral@binatomy.com</a>
+          <a href="tel:+393519790746">+39 351 979 0746</a>
+          <a href="tel:+390507917112">+39 050 791 7112 (studio)</a>
+          <a href="https://maps.app.goo.gl/pjif2sqSuy1ynXdL6" target="_blank">Scheda Google Maps · Via della Bastia 85 ↗</a>
+          <a href="https://www.instagram.com/koral.binatomy/" target="_blank">Instagram Koral ↗</a>
+          <a href="https://www.instagram.com/ilarialippi_atelierfotografico/" target="_blank">Instagram Ilaria ↗</a>
+          <a href="https://www.linkedin.com/in/federico-boggia" target="_blank">LinkedIn Federico ↗</a>
+          <a href="https://bink4.me/agency" target="_blank">Bink · Tutti i link ↗</a>
+        </div>
+        <div class="card-dashed" style="display:flex;flex-direction:column;gap:8px;font-size:13px;">
+          <strong>Pagine di stato &amp; Legali</strong>
+          <a href="401.html">401 · Area riservata clienti</a>
+          <a href="404.html">404 · Pagina non trovata</a>
+          <a href="500.html">500 · Errore temporaneo</a>
+          <a href="grazie.html">Conferma / Pagina Grazie</a>
+          <a href="https://koral.li/privacy-policy.html" target="_blank">Privacy Policy ↗</a>
+          <a href="https://koral.li/cookie-policy.html" target="_blank">Cookie Policy ↗</a>
+          <a href="https://koral.li/termini-condizioni.html" target="_blank">Termini e Condizioni ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <div id="waModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Scegli con chi parlare su WhatsApp">
     <div class="modal-box sm">
