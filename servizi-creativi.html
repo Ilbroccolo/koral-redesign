@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Servizi Creativi — Foto, Video e Siti Web | KORAL</title>
-  <link rel="stylesheet" href="styles.css?v=20261219" />
+  <link rel="stylesheet" href="styles.css?v=20261219b" />
 </head>
 <body>
 <header class="nav">
@@ -48,46 +48,82 @@
   <button class="seg-btn seg-iva-escl" onclick="setIva(false)">IVA esclusa <span class="seg-badge">-22%</span></button>
 </div>
     </div>
-    <div style="display:flex;flex-direction:column;gap:20px;">
-      <article id="foto" class="card-dashed split-card reveal">
-        <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
-          <span class="price-label">01 · Fotografia · da <strong data-net="390">€476</strong></span>
-          <h2>Fotografia aziendale, ritratti e prodotti</h2>
-          <p class="price-desc">Veniamo nella tua sede o nel nostro studio a Livorno. Post-produzione sempre inclusa, tagli pronti per sito e social, consegna in 7–10 giorni.</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
-            <a class="btn btn-dark" href="configura.html?servizio=foto">✦ Configura foto</a>
-            <button class="btn btn-outline" onclick="openProjectPopup(0)">Vedi caso studio →</button>
-          </div>
-        </div>
-        <div class="proj-thumb"><img src="assets/projects/londi_2.webp" alt="Servizio fotografico showroom" /></div>
-      </article>
-
-      <article id="video" class="card-dashed split-card reveal">
-        <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
-          <span class="price-label">02 · Video &amp; Reel · da <strong data-net="350">€427</strong></span>
-          <h2>Video aziendali, interviste e reel social</h2>
-          <p class="price-desc">Dal pacchetto Personal (1–3 video) al piano annuale con 2 mesi gratis. Montaggio, color grading e formati 9:16 + 16:9 pronti all'uso.</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
-            <a class="btn btn-dark" href="configura.html?servizio=video">✦ Configura video</a>
-            <button class="btn btn-outline" onclick="openProjectPopup(5)">Vedi caso studio →</button>
-          </div>
-        </div>
-        <div class="proj-thumb"><img src="assets/projects/versilia_2.webp" alt="Produzione video in mare" /></div>
-      </article>
-
-      <article id="siti" class="card-featured split-card reveal">
-        <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
-          <span class="badge-glass">03 · Siti Web &amp; E-commerce · da <strong data-net="2490">€3.038</strong></span>
-          <h2 style="color:#fff;">Siti veloci e Shop costruiti per farti trovare</h2>
-          <p class="price-desc">Struttura su misura sui tuoi obiettivi reali, pannello Kontent/Kommerce autonomo, dati strutturati SEO &amp; AI e rottamazione −<span data-net="200">€244</span>.</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
-            <a class="btn btn-dark" href="configura.html?servizio=sito">✦ Configura sito</a>
-            <button class="btn btn-white" onclick="openProjectPopup(1)">Vedi caso studio →</button>
-          </div>
-        </div>
-        <div class="proj-thumb"><img src="assets/projects/hotel_2.webp" alt="Sito web Hotel Massimo" /></div>
-      </article>
+    <div style="display:flex;flex-direction:column;gap:24px;">
+  <!-- 1. FOTOGRAFIA -->
+  <article id="foto" class="srv-block reveal">
+    <div class="srv-head">
+      <div>
+        <h2>Fotografia</h2>
+        <p style="font-size:13px;color:var(--text-muted);margin-top:4px;">Da 1 a 8 ore, post-produzione inclusa</p>
+      </div>
+      <div style="text-align:right;">
+        <span style="font-size:12px;color:var(--text-muted);">da </span>
+        <strong style="font-size:26px;letter-spacing:-.03em;" data-net="390" data-iva-label="true">€476 IVA incl.</strong>
+      </div>
     </div>
+    <p class="price-desc" style="max-width:820px;">Veniamo noi da te o vieni te nel nostro studio fotografico: ritratti tuoi e dello staff, ambienti, vetrina, prodotti, piatti. Quello che cambia da un pacchetto all'altro è il tempo che passiamo insieme: più ore vuol dire più ambienti, più situazioni e più scatti consegnati. La post-produzione è sempre compresa e le foto arrivano in alta risoluzione, più i tagli già pronti per sito e social.</p>
+    <div class="srv-rows">
+      <div class="srv-row"><div class="srv-row-info"><strong>Shooting entry · 1 ora</strong><span>15–20 foto finite: il ritratto e un ambiente</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="390" data-iva-label="true">€476 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=foto" title="Aggiungi al configuratore">+</a></div></div>
+      <div class="srv-row"><div class="srv-row-info"><strong>Shooting · 2 ore</strong><span>25–30 foto finite: staff, ambienti e vetrina</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="490" data-iva-label="true">€598 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=foto" title="Aggiungi al configuratore">+</a></div></div>
+      <div class="srv-row"><div class="srv-row-info"><strong>Shooting · 4 ore</strong><span>45–55 foto finite: più ambienti, i piatti o una linea di prodotti</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="690" data-iva-label="true">€842 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=foto" title="Aggiungi al configuratore">+</a></div></div>
+      <div class="srv-row"><div class="srv-row-info"><strong>Giornata · 8 ore</strong><span>80–100 foto finite: il catalogo prodotti di un e-commerce o tutta l'attività in un giorno</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="1290" data-iva-label="true">€1.574 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=foto" title="Aggiungi al configuratore">+</a></div></div>
+    </div>
+    <p class="srv-note">Trasferta inclusa entro un'ora di guida da Livorno: <strong data-net="190">€232</strong> tra una e due ore, <strong data-net="390">€476</strong> tra due e tre. Consegna in 7–10 giorni lavorativi dallo shooting.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="btn btn-dark" href="configura.html?servizio=foto">Apri il configuratore →</a>
+      <button class="btn btn-outline" onclick="openProjectPopup(0)">Vedi caso studio →</button>
+    </div>
+  </article>
+
+  <!-- 2. SHOOTING VIDEO -->
+  <article id="video" class="srv-block reveal">
+    <div class="srv-head">
+      <div>
+        <h2>Shooting video</h2>
+        <p style="font-size:13px;color:var(--text-muted);margin-top:4px;">Video aziendali e reel verticali per i social</p>
+      </div>
+      <div style="text-align:right;">
+        <span style="font-size:12px;color:var(--text-muted);">da </span>
+        <strong style="font-size:26px;letter-spacing:-.03em;" data-net="350" data-iva-label="true">€427 IVA incl.</strong>
+      </div>
+    </div>
+    <p class="price-desc" style="max-width:820px;">Veniamo noi da te o vieni te nel nostro studio e giriamo insieme con attrezzatura professionale. In ogni sessione sono inclusi storyboard, riprese e montaggio. La sessione di registrazione è sempre una e, chiaramente, in base alla durata cambia il numero di video consegnati: verticali per i social, orizzontali per il sito.</p>
+    <div class="srv-rows">
+      <div class="srv-row"><div class="srv-row-info"><strong>Shooting video · personal</strong><span>1–3 video, sessione da 1–2 ore: presenti te e la tua attività</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="350" data-iva-label="true">€427 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=video" title="Aggiungi al configuratore">+</a></div></div>
+      <div class="srv-row"><div class="srv-row-info"><strong>Shooting video · business</strong><span>5–8 video, sessione da 4–5 ore: format che puoi portare avanti da solo</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="490" data-iva-label="true">€598 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=video" title="Aggiungi al configuratore">+</a></div></div>
+      <div class="srv-row"><div class="srv-row-info"><strong>Shooting video · PRO+</strong><span>12 video e oltre, una sola giornata da 8 ore: l'immagine professionale della tua attività</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="1290" data-iva-label="true">€1.574 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=video" title="Aggiungi al configuratore">+</a></div></div>
+    </div>
+    <p class="srv-note">Business e PRO+ si possono portare avanti in continuativo: chi sottoscrive un anno paga dieci mesi su dodici. Consegna in una o due settimane dalle riprese; per la giornata PRO+ le date si concordano prima di partire. L'utilizzo è illimitato nel tempo e su tutti i canali dell'attività.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="btn btn-dark" href="configura.html?servizio=video">Apri il configuratore →</a>
+      <button class="btn btn-outline" onclick="openProjectPopup(5)">Vedi caso studio →</button>
+    </div>
+  </article>
+
+  <!-- 3. SITI WEB -->
+  <article id="siti" class="srv-block reveal">
+    <div class="srv-head">
+      <div>
+        <h2>Siti web</h2>
+        <p style="font-size:13px;color:var(--text-muted);margin-top:4px;">Posizionamento, testi e guide: la consulenza dietro le pagine</p>
+      </div>
+      <div style="text-align:right;">
+        <span style="font-size:12px;color:var(--text-muted);">da </span>
+        <strong style="font-size:26px;letter-spacing:-.03em;" data-net="2490" data-iva-label="true">€3.038 IVA incl.</strong>
+      </div>
+    </div>
+    <p class="price-desc" style="max-width:820px;"><strong>Il prezzo non è per le pagine: è per la consulenza che c'è dietro.</strong> Prima di disegnare lavoriamo con te sul posizionamento: chi sei, a chi parli, cosa ti distingue. Poi scriviamo noi i testi e le guide, partendo da una chiacchierata, e li mettiamo in pagina con le foto e i video giusti. Lo costruiamo su <strong>Kontent</strong>, la nostra piattaforma, o su <strong>Kommerce</strong> se vendi online. Lo puoi prendere da solo o insieme a uno shooting, e il primo anno di canone è incluso.</p>
+    <div class="srv-rows">
+      <div class="srv-row"><div class="srv-row-info"><strong>Sito</strong><span>Posizionamento, testi e guide; fino a 10 pagine, con il blog e il pannello per gestirlo da te</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="2490" data-iva-label="true">€3.038 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=sito" title="Aggiungi al configuratore">+</a></div></div>
+      <div class="srv-row"><div class="srv-row-info"><strong>E-commerce</strong><span>La stessa consulenza, il negozio su Kommerce e 10 pagine di sito</span></div><div class="srv-row-right"><span class="srv-row-price" data-net="4990" data-iva-label="true">€6.088 IVA incl.</span><a class="srv-plus" href="configura.html?servizio=shop" title="Aggiungi al configuratore">+</a></div></div>
+    </div>
+    <p class="srv-note">Dal secondo anno c'è il canone. Il <strong>Base</strong> è <strong data-net="39">€48</strong> al mese il sito e <strong data-net="49">€60</strong> al mese l'e-commerce, con la licenza d'uso della piattaforma, dominio, hosting, SSL, backup e aggiornamenti. Il <strong>Care</strong> è <strong data-net="109">€133</strong> al mese il sito e <strong data-net="159">€194</strong> l'e-commerce, e aggiunge un'ora al mese di lavoro SEO e AEO. Chi prepaga l'anno paga dieci mesi; le modifiche fuori canone partono da <strong data-net="40" data-iva-label="true">€49 IVA incl.</strong> l'ora. Se il logo non c'è, si aggiunge al sito per <strong data-net="590" data-iva-label="true">€720 IVA incl.</strong> Hai già un sito da rifare? Con la <a href="configura.html?servizio=sito" style="text-decoration:underline;font-weight:600;">rottamazione</a> togli <strong data-net="200">€244</strong>.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="btn btn-dark" href="configura.html?servizio=sito">Apri il configuratore →</a>
+      <button class="btn btn-outline" onclick="openProjectPopup(1)">Vedi caso studio →</button>
+    </div>
+  </article>
+</div>
   </div>
 </section>
 
@@ -106,12 +142,12 @@
       <div class="ff-top">
         <div style="max-width:340px;display:flex;flex-direction:column;gap:10px;">
           <strong style="font-size:18px;letter-spacing:-.02em;">KORAL</strong>
-          <p style="font-size:12.5px;color:var(--text-secondary);line-height:1.6;">Koral Identity Agency è un brand di Binatomy: fotografia, video e siti web. Affianchiamo professionisti, PMI e agenzie in Toscana, Liguria, Emilia-Romagna e Umbria.</p>
+          <p style="font-size:12.5px;color:var(--text-secondary);line-height:1.6;">Koral Identity Agency è un brand di Binatomy: fotografia, video e siti web. Affianchiamo agenzie, social media manager e liberi professionisti nella produzione per i loro clienti, in Toscana, Liguria, Emilia-Romagna e Umbria.</p>
           <div style="font-size:11.5px;color:var(--text-muted);line-height:1.6;padding-top:6px;border-top:1px dashed var(--border-dashed);">
             <strong style="color:var(--text-primary);display:block;">Un brand di BINATOMY S.R.L.</strong>
             P.IVA / CF: 02071300491<br/>
             Sede legale: Via della Bastia 85, 57122 Livorno (LI)<br/>
-            REA: LI-232932 · PEC: binatomy@pec.it
+            REA: LI-232932; PEC: binatomy@pec.it
           </div>
         </div>
         <div class="ff-cols">
@@ -120,28 +156,34 @@
             <a href="servizi-creativi.html#foto">Fotografia</a>
             <a href="servizi-creativi.html#video">Video e reel</a>
             <a href="servizi-creativi.html#siti">Siti web</a>
+            <a href="https://koral.li/white-label-agenzie/" target="_blank">White label per agenzie ↗</a>
             <a href="listino.html">Listino</a>
             <a href="configura.html">Preventivo su misura</a>
-            <a href="https://koral.li/white-label-agenzie/" target="_blank">White label per agenzie ↗</a>
           </div>
           <div class="ff-col">
             <strong>Risorse</strong>
+            <a href="https://koral.li/white-label-agenzie/" target="_blank">Per agenzie e professionisti ↗</a>
             <a href="progetti.html">Progetti</a>
-            <a href="index.html#team">Team</a>
-            <a href="call-conoscitiva.html">Call conoscitiva 15 min</a>
-            <a href="configura.html?servizio=sito">Rottama il tuo sito (−200 €)</a>
-            <a href="https://koral.li/porta-un-amico.html" target="_blank">Porta un amico ↗</a>
             <a href="https://koral.li/blog.php" target="_blank">Blog ↗</a>
-            <a href="https://koral.li/livorno.html" target="_blank">Studio a Livorno ↗</a>
-            <a href="https://koral.li/pisa.html" target="_blank">Studio a Pisa ↗</a>
+            <a href="index.html#team">Team</a>
+            <a href="index.html#faq">Domande Frequenti</a>
+            <a href="https://koral.li/porta-un-amico.html" target="_blank">Porta un amico: il passaparola ↗</a>
+            <a href="configura.html?servizio=sito">Rottama il tuo sito: 200 € di sconto</a>
+            <a href="https://koral.li/questionario.html" target="_blank">Questionario di orientamento ↗</a>
+            <a href="https://koral.li/questionario-clienti.html" target="_blank">Questionario per clienti ↗</a>
+            <a href="https://koral.li/livorno.html" target="_blank">Studio creativo a Livorno ↗</a>
+            <a href="https://koral.li/pisa.html" target="_blank">Studio creativo a Pisa ↗</a>
+            <a href="https://koral.li/#zone" target="_blank">Tutta la Toscana ↗</a>
           </div>
           <div class="ff-col">
-            <strong>Contatti &amp; Social</strong>
+            <strong>Contatti</strong>
             <button style="text-align:left;color:var(--text-primary);font-weight:600;" onclick="openWaModal()">WhatsApp diretto</button>
             <a href="mailto:koral@binatomy.com">koral@binatomy.com</a>
             <a href="tel:+393519790746">+39 351 979 0746</a>
-            <a href="tel:+390507917112">+39 050 791 7112 (studio)</a>
-            <a href="https://maps.app.goo.gl/pjif2sqSuy1ynXdL6" target="_blank">Scheda Google Maps ↗</a>
+            <a href="tel:+390507917112">+39 050 791 7112 studio</a>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+della+Bastia+85,+57122+Livorno+LI" target="_blank">Via della Bastia 85, Livorno ↗</a>
+            <a href="https://maps.app.goo.gl/pjif2sqSuy1ynXdL6" target="_blank">Scheda Google ↗</a>
+            <a href="https://koral.li/#zone" target="_blank">Operiamo in Toscana, Liguria, Emilia-Romagna e Umbria ↗</a>
             <a href="https://www.instagram.com/koral.binatomy/" target="_blank">Instagram Koral ↗</a>
             <a href="https://www.instagram.com/ilarialippi_atelierfotografico/" target="_blank">Instagram Ilaria ↗</a>
             <a href="https://www.linkedin.com/in/federico-boggia" target="_blank">LinkedIn Federico ↗</a>
@@ -152,7 +194,7 @@
       <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid var(--border-subtle);font-size:12.5px;">
         <div>
           <strong style="color:var(--text-primary);">Lo studio · Via della Bastia 85, 57122 Livorno (LI)</strong>
-          <span style="display:block;color:var(--text-muted);margin-top:2px;">Aperto su appuntamento, dal lunedì al venerdì 9–18 · Operiamo in Toscana, Liguria, Emilia-Romagna e Umbria.</span>
+          <span style="display:block;color:var(--text-muted);margin-top:2px;">Aperto su appuntamento, dal lunedì al venerdì 9–18.</span>
         </div>
         <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+della+Bastia+85,+57122+Livorno+LI" target="_blank">Indicazioni stradali ↗</a>
       </div>
@@ -165,7 +207,7 @@
           <a href="https://koral.li/termini-condizioni.html" target="_blank">Termini e Condizioni</a>
         </div>
         <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
-          <span>Un brand <a href="https://binatomy.com" target="_blank" style="text-decoration:underline;">Binatomy</a> · Partner <a href="https://bink4.me/agency" target="_blank" style="text-decoration:underline;">Bink</a></span>
+          <span>Un brand <a href="https://binatomy.com/" target="_blank" style="text-decoration:underline;">Binatomy</a> · Agenzia partner <a href="https://bink4.me/agency" target="_blank" style="text-decoration:underline;">Bink</a>, la piattaforma per prenotazioni, pagamenti e fatture</span>
           <button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="font-weight:600;color:var(--text-primary);">Torna su ↑</button>
         </div>
       </div>
@@ -173,6 +215,6 @@
     <div class="watermark" aria-hidden="true">KORAL</div>
   </div>
 </div>
-<script src="app.js?v=20261219"></script>
+<script src="app.js?v=20261219b"></script>
 </body>
 </html>
