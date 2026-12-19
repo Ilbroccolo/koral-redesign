@@ -282,7 +282,7 @@ const PROJECTS = [
     tag: "Ritratti Professionali",
     title: "Samuele Zei",
     loc: "Toscana · Nutrizionista & Studio",
-    img: "assets/hero-studio.jpg",
+    img: "assets/projects/zei_1.webp",
     liveUrl: "https://koral.li/progetti/samuele-zei/",
     liveDomain: "koral.li/progetti/samuele-zei",
     kpis: [
@@ -303,9 +303,9 @@ const PROJECTS = [
       "Consegna in 7 giorni lavorativi",
     ],
     gallery: [
-      ["assets/hero-studio.jpg", "01 · Ritratto professionale — scatto reale"],
-      ["assets/hero-studio.jpg", "02 · Ambiente studio e consulenza"],
-      ["assets/hero-studio.jpg", "03 · Dettagli e comunicazione empatica"],
+      ["assets/projects/zei_1.webp", "01 · Ritratto professionale — scatto reale"],
+      ["assets/projects/zei_2.webp", "02 · Ambiente studio e consulenza"],
+      ["assets/projects/zei_3.webp", "03 · Dettagli e comunicazione empatica"],
     ],
     quote: "«Mi sono sentito subito a mio agio e le foto fanno tutta la differenza sul mio profilo professionale.» — Samuele Zei",
   }
