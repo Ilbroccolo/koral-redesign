@@ -4,9 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Call Conoscitiva 15 Minuti & Preventivo | KORAL</title>
-  <link rel="stylesheet" href="styles.css?v=20261222d" />
+  <link rel="stylesheet" href="styles.css?v=20261222e" />
 </head>
 <body>
+<a class="skip-link" href="#main-content">Vai al contenuto principale</a>
 <header class="nav">
   <div class="nav-inner">
     <a class="nav-brand" href="index.html">Koral</a>
@@ -36,7 +37,7 @@
     <button class="btn btn-dark btn-full" style="margin-top:8px;" onclick="toggleMobileMenu();openWaModal()">✦ Scrivici su WhatsApp</button>
   </div>
 </header>
-<main>
+<main id="main-content">
 
 <section class="section">
   <div class="container hero-grid" style="align-items:start;">
@@ -50,7 +51,7 @@
         <div class="card-dashed"><strong>03 · Preventivo bloccato IVA inclusa</strong><p class="price-desc" style="margin-top:4px;">Date certe di consegna e cifra finale trasparente, senza vincoli.</p></div>
       </div>
     </div>
-    <form class="card-dashed reveal delay-1" action="grazie.html" style="display:flex;flex-direction:column;gap:16px;padding:24px;">
+    <form class="card-dashed reveal delay-1" action="grazie.html" onsubmit="recordConsentSubmission('call_conoscitiva', document.getElementById('chkMkt').checked, document.getElementById('chkAge').checked)" style="display:flex;flex-direction:column;gap:16px;padding:24px;">
       <h3>Prenota il tuo slot di 15 min</h3>
       <div>
         <label class="price-label" style="display:block;margin-bottom:8px;">1. Di cosa vuoi parlare?</label>
@@ -69,8 +70,20 @@
           <button type="button" class="btn btn-outline" onclick="this.parentNode.querySelectorAll('button').forEach(b=>b.className='btn btn-outline');this.className='btn btn-dark'">Gio · 16:30</button>
         </div>
       </div>
-      <input class="input" type="text" required placeholder="Il tuo nome e nome attività" />
-      <input class="input" type="text" required placeholder="Numero WhatsApp o Email" />
+            <input class="input" id="callName" type="text" required placeholder="Il tuo nome (solo dato necessario)" aria-label="Il tuo nome" />
+      <input class="input" id="callContact" type="text" required placeholder="Email o numero WhatsApp" aria-label="Email o numero WhatsApp" />
+      <label class="check-row">
+        <input id="chkTerms" type="checkbox" required />
+        <span>Dichiaro di aver letto e accettato la <a href="privacy.html" style="text-decoration:underline;font-weight:600;">Privacy Policy</a> e i <a href="termini.html" style="text-decoration:underline;font-weight:600;">Termini di Servizio</a> (obbligatorio).</span>
+      </label>
+      <label class="check-row">
+        <input id="chkAge" type="checkbox" required />
+        <span>Confermo di avere almeno 16 anni oppure di agire con il consenso esplicito di un genitore/tutore legale (obbligatorio).</span>
+      </label>
+      <label class="check-row">
+        <input id="chkMkt" type="checkbox" />
+        <span><em>(Facoltativo)</em> Acconsento a ricevere email informative/marketing da Koral. Potrò disiscrivermi in 1 click in qualsiasi momento da <a href="privacy.html#dsar" style="text-decoration:underline;">qui</a>.</span>
+      </label>
       <button type="submit" class="btn btn-dark btn-full">✦ Conferma call di 15 minuti</button>
     </form>
   </div>
@@ -81,7 +94,7 @@
   <div class="nex-wrap reveal">
     <div class="spotlight-cta">
       <h2>Trasforma la tua immagine in clienti.</h2>
-      <p>Foto, video e sito web costruiti insieme a te, con prezzi trasparenti IVA inclusa e consegna in 7–10 giorni.</p>
+      <p>Foto, video e sito web costruiti insieme a te, con prezzi trasparenti IVA inclusa e consegna stimata in 7–10 giorni lavorativi.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px;">
         <a class="btn btn-white" href="configura.html">✦ Configura il preventivo</a>
         <a class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.22);" href="call-conoscitiva.html">Prenota call 15 min →</a>
@@ -121,12 +134,13 @@
       <div class="ff-bot">
         <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
           <span>© 2026 Koral Studio</span>
-          <a href="https://koral.li/privacy-policy.html" target="_blank">Privacy</a>
-          <a href="https://koral.li/cookie-policy.html" target="_blank">Cookie</a>
-          <a href="https://koral.li/termini-condizioni.html" target="_blank">Termini</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="privacy.html#cookie">Cookie</a>
+          <a href="termini.html">Termini &amp; Rimborsi</a>
           <span>Un brand <a href="https://binatomy.com/" target="_blank" style="text-decoration:underline;">Binatomy</a> · Partner <a href="https://bink4.me/agency" target="_blank" style="text-decoration:underline;">Bink</a></span>
         </div>
         <div style="display:flex;gap:14px;align-items:center;">
+          <button onclick="openCookieSettings()" style="font-weight:500;color:var(--text-secondary);">Preferenze cookie</button>
           <button onclick="openLinksModal()" style="font-weight:500;color:var(--text-secondary);">Mappa link</button>
           <button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="font-weight:600;color:var(--text-primary);">Torna su ↑</button>
         </div>
@@ -135,6 +149,6 @@
     <div class="watermark" aria-hidden="true">KORAL</div>
   </div>
 </div>
-<script src="app.js?v=20261222d"></script>
+<script src="app.js?v=20261222e"></script>
 </body>
 </html>

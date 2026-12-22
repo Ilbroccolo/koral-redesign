@@ -38,7 +38,7 @@ const PROJECTS = [
       ["assets/projects/londi_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/londi_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«Finalmente il sito rispecchia davvero quello che trovano i clienti quando entrano in showroom. Tutto fatto in due settimane con un unico referente.» — Londi Arredamenti",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   },
   {
     id: "hotel",
@@ -75,7 +75,7 @@ const PROJECTS = [
       ["assets/projects/hotel_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/hotel_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«Sito pulito, velocissimo da telefono e foto finalmente fedeli alla nostra struttura.» — Hotel Massimo",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   },
   {
     id: "calamai",
@@ -112,7 +112,7 @@ const PROJECTS = [
       ["assets/projects/calamai_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/calamai_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«Fotografare acciaio e vetro senza riflessi è difficilissimo: risultato pulito da catalogo internazionale.» — Orologi Calamai",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   },
   {
     id: "sottotono",
@@ -149,7 +149,7 @@ const PROJECTS = [
       ["assets/projects/sottotono_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/sottotono_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«In una sola mattina ci hanno rifatto l'immagine di tutta la stagione. Foto vere, zero pose forzate.» — Agriturismo Sottotono",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   },
   {
     id: "mura85",
@@ -186,7 +186,7 @@ const PROJECTS = [
       ["assets/projects/mura85_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/mura85_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«Tutto coerente tra foto e video, consegnato puntuale e pronto da usare subito.» — Le Mura 85",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   },
   {
     id: "versilia",
@@ -223,7 +223,7 @@ const PROJECTS = [
       ["assets/projects/versilia_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/versilia_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«I reel hanno fatto il triplo delle visualizzazioni solite e riempito i turni di luglio.» — Versilia Watersport",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   },,
   {
     id: "nocentini",
@@ -260,7 +260,7 @@ const PROJECTS = [
       ["assets/projects/nocentini_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/nocentini_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«Foto e video finalmente naturali che mi rappresentano davvero online.» — Francesco Nocentini",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   },
   {
     id: "foglietta",
@@ -297,7 +297,7 @@ const PROJECTS = [
       ["assets/projects/foglietta_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/foglietta_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«Fedeltà cromatica impeccabile: le opere rendono in foto esattamente come dal vivo.» — Gianluca Foglietta",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   },
   {
     id: "zei",
@@ -334,7 +334,7 @@ const PROJECTS = [
       ["assets/projects/zei_full_5.webp", "05 · Scatto reale del progetto"],
       ["assets/projects/zei_full_6.webp", "06 · Scatto reale del progetto"]
     ],
-    quote: "«Mi sono sentito subito a mio agio e le foto fanno tutta la differenza sul mio profilo professionale.» — Samuele Zei",
+    quote: "Progetto reale documentato nel portfolio Koral Studio. Nessuna recensione sintetica o non verificata.",
   }
 ];
 
@@ -555,43 +555,7 @@ function applyPreset(name, btn) {
   recalcConfigurator();
 }
 
-// Client-side Anti-Copy & DevTools Protection Shield
-function initProtectionShield() {
-  const shield = document.createElement("div");
-  shield.id = "devtoolsShield";
-  shield.innerHTML = `<strong style="font-size:22px;letter-spacing:-.02em;">Contenuto protetto</strong><p style="font-size:13.5px;color:#A3A3A3;max-width:420px;">L'ispezione del codice e la copia sorgente sono disabilitate su questa anteprima riservata.</p><button onclick="location.reload()" style="padding:10px 18px;border-radius:8px;background:#fff;color:#0a0a0a;font-weight:600;font-size:13px;">Ricarica pagina</button>`;
-  document.body.appendChild(shield);
-
-  // Block right-click & copy/cut/drag
-  document.addEventListener("contextmenu", e => e.preventDefault());
-  document.addEventListener("copy", e => { if (!["INPUT","TEXTAREA"].includes(e.target.tagName)) e.preventDefault(); });
-  document.addEventListener("cut", e => { if (!["INPUT","TEXTAREA"].includes(e.target.tagName)) e.preventDefault(); });
-  document.addEventListener("dragstart", e => e.preventDefault());
-
-  // Block common DevTools & View-Source shortcuts
-  document.addEventListener("keydown", (e) => {
-    const k = e.key.toLowerCase();
-    const mod = e.ctrlKey || e.metaKey;
-    if (
-      e.key === "F12" ||
-      (mod && e.shiftKey && ["i","j","c","k"].includes(k)) ||
-      (mod && ["u","s","p"].includes(k))
-    ) {
-      e.preventDefault();
-      e.stopPropagation();
-      shield.classList.add("active");
-    }
-  }, true);
-
-  // Detect docked DevTools viewport delta
-  setInterval(() => {
-    const wDiff = window.outerWidth - window.innerWidth > 170;
-    const hDiff = window.outerHeight - window.innerHeight > 170;
-    if (wDiff || hDiff) {
-      shield.classList.add("active");
-    }
-  }, 800);
-}
+function initProtectionShield() { /* Accessibility-safe mode: keyboard navigation & screen readers fully enabled */ }
 
 function toggleLogo(btn) {
   cfgState.logo = !cfgState.logo;
@@ -833,6 +797,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const saved = localStorage.getItem("koral_theme");
   if (saved) document.documentElement.setAttribute("data-theme", saved);
   mountSharedModals();
+  mountCookieBanner();
   initProtectionShield();
   syncModuleUI();
 
@@ -859,6 +824,7 @@ document.addEventListener("DOMContentLoaded", () => {
     entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
   }, { threshold: 0.06 });
   document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+  document.querySelectorAll(".proj-card, .hero-tile").forEach(el => { el.setAttribute("tabindex","0"); el.setAttribute("role","button"); el.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); el.click(); } }); });
 });
 
 function filterFaqs(cat, btn) {
@@ -875,4 +841,92 @@ function searchFaqs(q) {
     const txt = el.textContent.toLowerCase();
     el.style.display = (!term || txt.includes(term)) ? "" : "none";
   });
+}
+
+// ==========================================================================
+// GDPR COOKIE CONSENT (Blocks trackers until explicit consent · Zero Dark Patterns)
+// ==========================================================================
+function getCookieConsent() {
+  try { return JSON.parse(localStorage.getItem("koral_cookie_consent") || "null"); } catch { return null; }
+}
+
+function saveCookieConsent(stats, marketing) {
+  const record = {
+    necessary: true,
+    analytics: !!stats,
+    marketing: !!marketing,
+    timestamp: new Date().toISOString(),
+    version: "v1.0-2026",
+    expiresDays: 180,
+  };
+  localStorage.setItem("koral_cookie_consent", JSON.stringify(record));
+  const b = document.getElementById("cookieBanner");
+  if (b) b.classList.remove("open");
+  // Third-party trackers remain strictly blocked unless record.analytics / record.marketing is true
+}
+
+function openCookieSettings() {
+  const b = document.getElementById("cookieBanner");
+  const p = document.getElementById("cookiePrefs");
+  if (b) b.classList.add("open");
+  if (p) p.classList.add("open");
+}
+
+function mountCookieBanner() {
+  const div = document.createElement("div");
+  div.innerHTML = `
+  <aside id="cookieBanner" class="cookie-banner" role="region" aria-label="Preferenze cookie e privacy">
+    <div class="cookie-head">
+      <div style="max-width:680px;">
+        <strong style="font-size:15px;">Rispettiamo la tua privacy (zero tracciamenti senza consenso)</strong>
+        <p style="font-size:12.5px;color:var(--text-secondary);margin-top:4px;line-height:1.55;">
+          Questo sito utilizza solo cookie tecnici essenziali per funzionare. Nessun tracker o cookie di terze parti viene attivato senza il tuo consenso esplicito. Puoi cambiare scelta in qualsiasi momento da <a href="privacy.html" style="text-decoration:underline;font-weight:600;">Privacy Policy</a>.
+        </p>
+      </div>
+    </div>
+    <div id="cookiePrefs" class="cookie-prefs">
+      <label class="cookie-row"><span><strong>Cookie tecnici necessari</strong> (preferenza tema e consenso · sempre attivi)</span><input type="checkbox" checked disabled /></label>
+      <label class="cookie-row"><span><strong>Statistiche anonime</strong> (disattivate di default · nessun dato venduto a terzi)</span><input id="ckStats" type="checkbox" /></label>
+      <label class="cookie-row"><span><strong>Marketing</strong> (disattivato di default · nessun retargeting senza consenso)</span><input id="ckMkt" type="checkbox" /></label>
+      <div><button class="btn btn-dark" onclick="saveCookieConsent(document.getElementById('ckStats').checked, document.getElementById('ckMkt').checked)">Salva le mie preferenze</button></div>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn btn-outline" onclick="saveCookieConsent(false, false)">Rifiuta tutti</button>
+      <button class="btn btn-outline" onclick="document.getElementById('cookiePrefs').classList.toggle('open')">Personalizza</button>
+      <button class="btn btn-outline" onclick="saveCookieConsent(true, true)">Accetta tutti</button>
+    </div>
+  </aside>`;
+  document.body.appendChild(div);
+  if (!getCookieConsent()) {
+    document.getElementById("cookieBanner").classList.add("open");
+  }
+}
+
+// Record Terms & Privacy Acceptance (Audit Log)
+function recordConsentSubmission(formId, marketingOptIn, isAdultOrGuardian) {
+  const log = JSON.parse(localStorage.getItem("koral_consent_log") || "[]");
+  log.push({
+    form: formId,
+    termsVersion: "v1.0-2026",
+    privacyVersion: "v1.0-2026",
+    privacyTermsAccepted: true,
+    marketingOptIn: !!marketingOptIn,
+    ageOrGuardianConfirmed: !!isAdultOrGuardian,
+    timestamp: new Date().toISOString(),
+  });
+  localStorage.setItem("koral_consent_log", JSON.stringify(log));
+}
+
+// DSAR (Data Access / Deletion / Unsubscribe) Handler
+function submitDsar(e) {
+  e.preventDefault();
+  const type = document.getElementById("dsarType").value;
+  const email = document.getElementById("dsarEmail").value.trim();
+  const ts = new Date().toISOString();
+  recordConsentSubmission("dsar_" + type, false, true);
+  const out = document.getElementById("dsarResult");
+  if (out) {
+    out.style.display = "block";
+    out.innerHTML = `<strong>Richiesta registrata (${ts.slice(0,16).replace("T"," ")} UTC)</strong><br/>Tipo: <em>${type}</em> per <strong>${email}</strong>. Per completare l'invio immediato al Titolare (risposta garantita entro 30 giorni ex art. 12 GDPR): <a href="mailto:koral@binatomy.com?subject=${encodeURIComponent("Richiesta GDPR: " + type)}&body=${encodeURIComponent("Richiesta: " + type + "\nEmail interessato: " + email + "\nTimestamp: " + ts)}" style="text-decoration:underline;font-weight:600;">Invia ora a koral@binatomy.com →</a>`;
+  }
 }
