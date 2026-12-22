@@ -357,7 +357,8 @@ function updateAllPrices() {
   });
   document.querySelectorAll(".seg-iva-incl").forEach(b => b.classList.toggle("active", ivaInclusa));
   document.querySelectorAll(".seg-iva-escl").forEach(b => b.classList.toggle("active", !ivaInclusa));
-  if (typeof recalcConfigurator === "function") recalcConfigurator();
+  if (typeof recalcConfigurator === "function") syncModuleUI();
+  recalcConfigurator();
 }
 
 function setIva(incl) {
@@ -493,30 +494,116 @@ function filterProjects(cat, btn) {
 }
 
 // Configurator (Zero Math Bugs)
-const cfgState = { foto: 390, video: 350, sito: 2490, rottama: true, logo: false, trasferta: 0 };
+const cfgState = { foto: 390, video: 0, sito: 2490, rottama: true, logo: false, trasferta: 0 };
 
 function selectCfg(group, netVal, btn) {
   cfgState[group] = netVal;
   btn.closest(".cfg-options, .cfg-options-auto").querySelectorAll(".cfg-opt").forEach(o => o.classList.remove("selected"));
   btn.classList.add("selected");
+  syncModuleUI();
   recalcConfigurator();
 }
 
 function toggleTrasferta(btn) {
   cfgState.trasferta = cfgState.trasferta === 0 ? 190 : 0;
   btn.classList.toggle("selected", cfgState.trasferta > 0);
+  syncModuleUI();
   recalcConfigurator();
+}
+
+
+function syncModuleUI() {
+  const line = (n) => ivaInclusa ? Math.round(n * 1.22) : n;
+  const setMod = (id, badgeId, val) => {
+    const m = document.getElementById(id);
+    const b = document.getElementById(badgeId);
+    if (!m || !b) return;
+    m.classList.toggle("on", val > 0);
+    b.textContent = val > 0 ? "€" + line(val).toLocaleString("it-IT") : "Spento";
+    b.style.color = val > 0 ? "var(--text-primary)" : "var(--text-muted)";
+  };
+  setMod("modFoto", "modFotoBadge", cfgState.foto);
+  setMod("modVideo", "modVideoBadge", cfgState.video);
+  setMod("modSito", "modSitoBadge", cfgState.sito);
+}
+
+function toggleModule(group) {
+  const defaults = { foto: 390, video: 350, sito: 2490 };
+  cfgState[group] = cfgState[group] > 0 ? 0 : defaults[group];
+  syncModuleUI();
+  syncModuleUI();
+  recalcConfigurator();
+}
+
+function selectTrasf(netVal, btn) {
+  cfgState.trasferta = netVal;
+  btn.parentNode.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  syncModuleUI();
+  recalcConfigurator();
+}
+
+function applyPreset(name, btn) {
+  document.querySelectorAll(".cfg-presets .cfg-preset").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  if (name === "combo") { cfgState.foto = 390; cfgState.video = 0; cfgState.sito = 2490; cfgState.rottama = true; }
+  if (name === "media") { cfgState.foto = 490; cfgState.video = 350; cfgState.sito = 0; cfgState.rottama = false; }
+  if (name === "full")  { cfgState.foto = 690; cfgState.video = 490; cfgState.sito = 2490; cfgState.rottama = true; }
+  if (name === "zero")  { cfgState.foto = 0; cfgState.video = 0; cfgState.sito = 0; cfgState.rottama = false; cfgState.logo = false; }
+  syncModuleUI();
+  syncModuleUI();
+  recalcConfigurator();
+}
+
+// Client-side Anti-Copy & DevTools Protection Shield
+function initProtectionShield() {
+  const shield = document.createElement("div");
+  shield.id = "devtoolsShield";
+  shield.innerHTML = `<strong style="font-size:22px;letter-spacing:-.02em;">Contenuto protetto</strong><p style="font-size:13.5px;color:#A3A3A3;max-width:420px;">L'ispezione del codice e la copia sorgente sono disabilitate su questa anteprima riservata.</p><button onclick="location.reload()" style="padding:10px 18px;border-radius:8px;background:#fff;color:#0a0a0a;font-weight:600;font-size:13px;">Ricarica pagina</button>`;
+  document.body.appendChild(shield);
+
+  // Block right-click & copy/cut/drag
+  document.addEventListener("contextmenu", e => e.preventDefault());
+  document.addEventListener("copy", e => { if (!["INPUT","TEXTAREA"].includes(e.target.tagName)) e.preventDefault(); });
+  document.addEventListener("cut", e => { if (!["INPUT","TEXTAREA"].includes(e.target.tagName)) e.preventDefault(); });
+  document.addEventListener("dragstart", e => e.preventDefault());
+
+  // Block common DevTools & View-Source shortcuts
+  document.addEventListener("keydown", (e) => {
+    const k = e.key.toLowerCase();
+    const mod = e.ctrlKey || e.metaKey;
+    if (
+      e.key === "F12" ||
+      (mod && e.shiftKey && ["i","j","c","k"].includes(k)) ||
+      (mod && ["u","s","p"].includes(k))
+    ) {
+      e.preventDefault();
+      e.stopPropagation();
+      shield.classList.add("active");
+    }
+  }, true);
+
+  // Detect docked DevTools viewport delta
+  setInterval(() => {
+    const wDiff = window.outerWidth - window.innerWidth > 170;
+    const hDiff = window.outerHeight - window.innerHeight > 170;
+    if (wDiff || hDiff) {
+      shield.classList.add("active");
+    }
+  }, 800);
 }
 
 function toggleLogo(btn) {
   cfgState.logo = !cfgState.logo;
-  btn.classList.toggle("selected", cfgState.logo);
+  btn.classList.toggle("active", cfgState.logo);
+  syncModuleUI();
   recalcConfigurator();
 }
 
 function toggleRottama(btn) {
   cfgState.rottama = !cfgState.rottama;
-  btn.classList.toggle("selected", cfgState.rottama);
+  btn.classList.toggle("active", cfgState.rottama);
+  syncModuleUI();
   recalcConfigurator();
 }
 
@@ -746,6 +833,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const saved = localStorage.getItem("koral_theme");
   if (saved) document.documentElement.setAttribute("data-theme", saved);
   mountSharedModals();
+  initProtectionShield();
+  syncModuleUI();
 
   document.querySelectorAll(".faq-trigger").forEach(btn => {
     btn.addEventListener("click", () => {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Configura il tuo Preventivo | KORAL</title>
-  <link rel="stylesheet" href="styles.css?v=20261222c" />
+  <link rel="stylesheet" href="styles.css?v=20261222d" />
 </head>
 <body>
 <header class="nav">
@@ -52,50 +52,81 @@
     </div>
     <div class="cfg-layout">
       <div>
-        <div class="cfg-step reveal">
-          <div class="cfg-step-title">01 · Fotografia <span style="font-weight:400;color:var(--text-muted);font-size:12px;">(post-produzione sempre inclusa)</span></div>
-          <div class="cfg-options-auto">
-            <button class="cfg-opt" onclick="selectCfg('foto', 0, this)"><strong>Nessuna</strong><span class="cfg-opt-sub">Salta servizio</span><span class="cfg-opt-price">€0</span></button>
-            <button class="cfg-opt selected" onclick="selectCfg('foto', 390, this)"><strong>Entry · 1 ora</strong><span class="cfg-opt-sub">15–20 foto finite</span><span class="cfg-opt-price" data-net="390" data-iva-label="true">€476 IVA incl.</span></button>
-            <button class="cfg-opt" onclick="selectCfg('foto', 490, this)"><strong>Shooting · 2 ore</strong><span class="cfg-opt-sub">25–30 foto finite</span><span class="cfg-opt-price" data-net="490" data-iva-label="true">€598 IVA incl.</span></button>
-            <button class="cfg-opt" onclick="selectCfg('foto', 690, this)"><strong>Shooting · 4 ore</strong><span class="cfg-opt-sub">45–55 foto finite</span><span class="cfg-opt-price" data-net="690" data-iva-label="true">€842 IVA incl.</span></button>
-            <button class="cfg-opt" onclick="selectCfg('foto', 1290, this)"><strong>Giornata · 8 ore</strong><span class="cfg-opt-sub">80–100 foto finite</span><span class="cfg-opt-price" data-net="1290" data-iva-label="true">€1.574 IVA incl.</span></button>
+        <div class="cfg-presets reveal">
+          <button class="cfg-preset active" onclick="applyPreset('combo', this)">✦ Sito + Shooting (Più scelto)</button>
+          <button class="cfg-preset" onclick="applyPreset('media', this)">Solo Foto &amp; Video</button>
+          <button class="cfg-preset" onclick="applyPreset('full', this)">Tutto completo</button>
+          <button class="cfg-preset" onclick="applyPreset('zero', this)">Parti da zero</button>
+        </div>
+
+        <!-- Modulo 01: Fotografia -->
+        <div id="modFoto" class="cfg-module on reveal">
+          <button class="cfg-mod-head" onclick="toggleModule('foto')">
+            <div class="cfg-mod-left">
+              <span class="cfg-switch"></span>
+              <div><strong>Fotografia</strong><div style="font-size:12px;color:var(--text-muted);">Ritratti, ambienti, prodotti · post-produzione inclusa</div></div>
+            </div>
+            <strong id="modFotoBadge" style="font-size:14px;" data-net="390">€476</strong>
+          </button>
+          <div class="cfg-mod-body">
+            <div class="cfg-options-auto">
+              <button class="cfg-opt selected" data-val="390" onclick="selectCfg('foto', 390, this)"><strong>Entry · 1 ora</strong><span class="cfg-opt-sub">15–20 foto finite</span><span class="cfg-opt-price" data-net="390">€476</span></button>
+              <button class="cfg-opt" data-val="490" onclick="selectCfg('foto', 490, this)"><strong>Shooting · 2 ore</strong><span class="cfg-opt-sub">25–30 foto finite</span><span class="cfg-opt-price" data-net="490">€598</span></button>
+              <button class="cfg-opt" data-val="690" onclick="selectCfg('foto', 690, this)"><strong>Shooting · 4 ore</strong><span class="cfg-opt-sub">45–55 foto finite</span><span class="cfg-opt-price" data-net="690">€842</span></button>
+              <button class="cfg-opt" data-val="1290" onclick="selectCfg('foto', 1290, this)"><strong>Giornata · 8 ore</strong><span class="cfg-opt-sub">80–100 foto finite</span><span class="cfg-opt-price" data-net="1290">€1.574</span></button>
+            </div>
           </div>
         </div>
 
-        <div class="cfg-step reveal delay-1">
-          <div class="cfg-step-title">02 · Shooting Video &amp; Reel <span style="font-weight:400;color:var(--text-muted);font-size:12px;">(storyboard, riprese e montaggio inclusi)</span></div>
-          <div class="cfg-options-auto">
-            <button class="cfg-opt" onclick="selectCfg('video', 0, this)"><strong>Nessuno</strong><span class="cfg-opt-sub">Salta servizio</span><span class="cfg-opt-price">€0</span></button>
-            <button class="cfg-opt selected" onclick="selectCfg('video', 350, this)"><strong>Personal · 1–2h</strong><span class="cfg-opt-sub">1–3 video finiti</span><span class="cfg-opt-price" data-net="350" data-iva-label="true">€427 IVA incl.</span></button>
-            <button class="cfg-opt" onclick="selectCfg('video', 490, this)"><strong>Business · 4–5h</strong><span class="cfg-opt-sub">5–8 video finiti</span><span class="cfg-opt-price" data-net="490" data-iva-label="true">€598 IVA incl.</span></button>
-            <button class="cfg-opt" onclick="selectCfg('video', 1290, this)"><strong>PRO+ · 8 ore</strong><span class="cfg-opt-sub">12+ video finiti</span><span class="cfg-opt-price" data-net="1290" data-iva-label="true">€1.574 IVA incl.</span></button>
+        <!-- Modulo 02: Video -->
+        <div id="modVideo" class="cfg-module reveal delay-1">
+          <button class="cfg-mod-head" onclick="toggleModule('video')">
+            <div class="cfg-mod-left">
+              <span class="cfg-switch"></span>
+              <div><strong>Shooting Video &amp; Reel</strong><div style="font-size:12px;color:var(--text-muted);">Storyboard, riprese, montaggio 16:9 e 9:16</div></div>
+            </div>
+            <strong id="modVideoBadge" style="font-size:13px;color:var(--text-muted);">Spento</strong>
+          </button>
+          <div class="cfg-mod-body">
+            <div class="cfg-options">
+              <button class="cfg-opt selected" data-val="350" onclick="selectCfg('video', 350, this)"><strong>Personal · 1–2h</strong><span class="cfg-opt-sub">1–3 video finiti</span><span class="cfg-opt-price" data-net="350">€427</span></button>
+              <button class="cfg-opt" data-val="490" onclick="selectCfg('video', 490, this)"><strong>Business · 4–5h</strong><span class="cfg-opt-sub">5–8 video finiti</span><span class="cfg-opt-price" data-net="490">€598</span></button>
+              <button class="cfg-opt" data-val="1290" onclick="selectCfg('video', 1290, this)"><strong>PRO+ · 8 ore</strong><span class="cfg-opt-sub">12+ video finiti</span><span class="cfg-opt-price" data-net="1290">€1.574</span></button>
+            </div>
           </div>
         </div>
 
-        <div class="cfg-step reveal delay-2">
-          <div class="cfg-step-title">03 · Sito Web o E-commerce <span style="font-weight:400;color:var(--text-muted);font-size:12px;">(1° anno canone Kontent / Kommerce incluso)</span></div>
-          <div class="cfg-options">
-            <button class="cfg-opt" onclick="selectCfg('sito', 0, this)"><strong>Nessuno</strong><span class="cfg-opt-sub">Solo foto/video</span><span class="cfg-opt-price">€0</span></button>
-            <button class="cfg-opt selected" onclick="selectCfg('sito', 2490, this)"><strong>Sito Web Kontent</strong><span class="cfg-opt-sub">Consulenza, testi, blog + 1° anno</span><span class="cfg-opt-price" data-net="2490" data-iva-label="true">€3.038 IVA incl.</span></button>
-            <button class="cfg-opt" onclick="selectCfg('sito', 4990, this)"><strong>E-commerce Kommerce</strong><span class="cfg-opt-sub">Shop completo + 1° anno</span><span class="cfg-opt-price" data-net="4990" data-iva-label="true">€6.088 IVA incl.</span></button>
+        <!-- Modulo 03: Sito Web / E-commerce -->
+        <div id="modSito" class="cfg-module on reveal delay-2">
+          <button class="cfg-mod-head" onclick="toggleModule('sito')">
+            <div class="cfg-mod-left">
+              <span class="cfg-switch"></span>
+              <div><strong>Sito Web o E-commerce</strong><div style="font-size:12px;color:var(--text-muted);">Consulenza, testi, pannello autonomo + 1° anno incluso</div></div>
+            </div>
+            <strong id="modSitoBadge" style="font-size:14px;" data-net="2490">€3.038</strong>
+          </button>
+          <div class="cfg-mod-body">
+            <div class="cfg-options" style="grid-template-columns:repeat(2,1fr);">
+              <button class="cfg-opt selected" data-val="2490" onclick="selectCfg('sito', 2490, this)"><strong>Sito Web Kontent</strong><span class="cfg-opt-sub">Fino a 10 pagine, blog + 1° anno</span><span class="cfg-opt-price" data-net="2490">€3.038</span></button>
+              <button class="cfg-opt" data-val="4990" onclick="selectCfg('sito', 4990, this)"><strong>E-commerce Kommerce</strong><span class="cfg-opt-sub">Shop completo + 1° anno</span><span class="cfg-opt-price" data-net="4990">€6.088</span></button>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;padding-top:4px;">
+              <button id="btnRottama" class="cfg-preset active" onclick="toggleRottama(this)">✓ Rottamazione vecchio sito (−<span data-net="200">€244</span>)</button>
+              <button id="btnLogo" class="cfg-preset" onclick="toggleLogo(this)">+ Aggiungi creazione Logo (+<span data-net="590">€720</span>)</button>
+            </div>
           </div>
         </div>
 
-        <div class="cfg-step reveal delay-2">
-          <div class="cfg-step-title">04 · Trasferta da Livorno</div>
-          <div class="cfg-options">
-            <button class="cfg-opt selected" onclick="selectCfg('trasferta', 0, this)"><strong>Entro 1 ora</strong><span class="cfg-opt-sub">Livorno, Pisa, Lucca, Firenze</span><span class="cfg-opt-price">Inclusa (€0)</span></button>
-            <button class="cfg-opt" onclick="selectCfg('trasferta', 190, this)"><strong>Tra 1 e 2 ore</strong><span class="cfg-opt-sub">Toscana estesa / Liguria</span><span class="cfg-opt-price">+<span data-net="190">€232</span></span></button>
-            <button class="cfg-opt" onclick="selectCfg('trasferta', 390, this)"><strong>Tra 2 e 3 ore</strong><span class="cfg-opt-sub">Emilia-Romagna / Umbria</span><span class="cfg-opt-price">+<span data-net="390">€476</span></span></button>
+        <!-- Riga compatta Trasferta -->
+        <div class="card-dashed reveal delay-3" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 20px;">
+          <div>
+            <strong style="font-size:13.5px;">Trasferta da Livorno</strong>
+            <div style="font-size:12px;color:var(--text-muted);">Inclusa entro 1 ora di guida</div>
           </div>
-        </div>
-
-        <div class="cfg-step reveal delay-3">
-          <div class="cfg-step-title">05 · Extra &amp; Sconti</div>
-          <div class="cfg-options" style="grid-template-columns:repeat(2,1fr);">
-            <button class="cfg-opt selected" onclick="toggleRottama(this)"><strong>Rottamazione vecchio sito</strong><span class="cfg-opt-sub">Hai già un sito da sostituire</span><span class="cfg-opt-price">−<span data-net="200">€244</span></span></button>
-            <button class="cfg-opt" onclick="toggleLogo(this)"><strong>Aggiungi creazione Logo</strong><span class="cfg-opt-sub">Se non hai ancora un logo professionale</span><span class="cfg-opt-price">+<span data-net="590">€720</span></span></button>
+          <div class="seg-toggle">
+            <button class="seg-btn active" onclick="selectTrasf(0, this)">Entro 1h · Gratis</button>
+            <button class="seg-btn" onclick="selectTrasf(190, this)">1–2h (+<span data-net="190">€232</span>)</button>
+            <button class="seg-btn" onclick="selectTrasf(390, this)">2–3h (+<span data-net="390">€476</span>)</button>
           </div>
         </div>
       </div>
@@ -175,6 +206,6 @@
     <div class="watermark" aria-hidden="true">KORAL</div>
   </div>
 </div>
-<script src="app.js?v=20261222c"></script>
+<script src="app.js?v=20261222d"></script>
 </body>
 </html>

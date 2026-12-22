@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Foto, video e siti web per chi ci mette la faccia | KORAL</title>
-  <link rel="stylesheet" href="styles.css?v=20261222c" />
+  <link rel="stylesheet" href="styles.css?v=20261222d" />
 </head>
 <body>
 <header class="nav">
@@ -38,20 +38,31 @@
 </header>
 <main>
 
-<section class="section">
-  <div class="container hero-grid">
-    <div class="hero-copy reveal">
-      <span class="kicker">Livorno · Operativi in tutto il Centro-Nord Italia</span>
+<section class="hero-editorial">
+  <div class="container">
+    <div class="hero-center reveal">
+      <span class="pill-tag">Studio a Livorno · Operativi in Toscana e Centro-Nord</span>
       <h1>Foto, video e siti web per chi ci mette la faccia.</h1>
-      <p class="lead">Lavori direttamente con noi due e il nostro team, non con un account e quattro freelance a caso. Prezzi chiari IVA inclusa e consegna in 7–10 giorni.</p>
-      <div class="hero-ctas">
+      <p class="lead">Lavori direttamente con noi due e il nostro team — nessun commerciale, nessun carosello infinito. Prezzi chiari IVA inclusa e consegna in 7–10 giorni.</p>
+      <div class="hero-ctas" style="justify-content:center;">
         <a class="btn btn-dark" href="configura.html">✦ Configura il preventivo</a>
-        <a class="btn btn-outline" href="progetti.html">Guarda i progetti reali →</a>
+        <a class="btn btn-outline" href="progetti.html">Esplora i 9 progetti reali →</a>
         <a class="btn btn-outline" href="call-conoscitiva.html">Call 15 min</a>
       </div>
     </div>
-    <div class="hero-photo reveal delay-1">
-      <img src="assets/hero-studio.jpg" alt="Studio Koral in Toscana" />
+    <div class="hero-showcase reveal delay-1">
+      <div class="hero-tile main" onclick="openProjectPopup(0)">
+        <img src="assets/projects/londi_full_1.webp" alt="Londi Arredamenti — Showroom" />
+        <span class="hero-tile-cap">Londi Arredamenti · Foto, Video &amp; Sito ↗</span>
+      </div>
+      <div class="hero-tile" onclick="openProjectPopup(1)">
+        <img src="assets/projects/hotel_full_1.webp" alt="Hotel Massimo" />
+        <span class="hero-tile-cap">Hotel Massimo · Foto &amp; Sito ↗</span>
+      </div>
+      <div class="hero-tile" onclick="openProjectPopup(2)">
+        <img src="assets/projects/calamai_full_1.webp" alt="Orologi Calamai" />
+        <span class="hero-tile-cap">Orologi Calamai · Still Life ↗</span>
+      </div>
     </div>
   </div>
 </section>
@@ -432,6 +443,6 @@
     <div class="watermark" aria-hidden="true">KORAL</div>
   </div>
 </div>
-<script src="app.js?v=20261222c"></script>
+<script src="app.js?v=20261222d"></script>
 </body>
 </html>
