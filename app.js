@@ -31,9 +31,12 @@ const PROJECTS = [
       "Video presentazione showroom 60s + 3 reel social",
     ],
     gallery: [
-      ["assets/projects/londi_2.webp", "01 · Showroom principale — scatto reale"],
-      ["assets/projects/londi_3.webp", "02 · Ambienti e composizioni d'arredo"],
-      ["assets/projects/londi_4.webp", "03 · Dettagli materiali e luce naturale"],
+      ["assets/projects/londi_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/londi_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/londi_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/londi_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/londi_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/londi_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«Finalmente il sito rispecchia davvero quello che trovano i clienti quando entrano in showroom. Tutto fatto in due settimane con un unico referente.» — Londi Arredamenti",
   },
@@ -65,9 +68,12 @@ const PROJECTS = [
       "Ottimizzazione velocità e dati strutturati SEO/AI",
     ],
     gallery: [
-      ["assets/projects/hotel_2.webp", "01 · Ambienti e camere — scatto reale"],
-      ["assets/projects/hotel_3.webp", "02 · Dettagli accoglienza e luce"],
-      ["assets/projects/hotel_4.webp", "03 · Spazi comuni e vista"],
+      ["assets/projects/hotel_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/hotel_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/hotel_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/hotel_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/hotel_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/hotel_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«Sito pulito, velocissimo da telefono e foto finalmente fedeli alla nostra struttura.» — Hotel Massimo",
   },
@@ -99,9 +105,12 @@ const PROJECTS = [
       "Coerenza cromatica su tutta la collezione",
     ],
     gallery: [
-      ["assets/projects/calamai_2.webp", "01 · Still life cronografo — scatto reale"],
-      ["assets/projects/calamai_3.webp", "02 · Dettaglio quadrante e cassa"],
-      ["assets/projects/calamai_4.webp", "03 · Composizione catalogo e-commerce"],
+      ["assets/projects/calamai_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/calamai_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/calamai_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/calamai_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/calamai_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/calamai_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«Fotografare acciaio e vetro senza riflessi è difficilissimo: risultato pulito da catalogo internazionale.» — Orologi Calamai",
   },
@@ -133,9 +142,12 @@ const PROJECTS = [
       "Consegna in 7 giorni lavorativi",
     ],
     gallery: [
-      ["assets/projects/sottotono_2.webp", "01 · Ambienti e atmosfera — scatto reale"],
-      ["assets/projects/sottotono_3.webp", "02 · Dettagli interni e luce"],
-      ["assets/projects/sottotono_4.webp", "03 · Esterni e natura toscana"],
+      ["assets/projects/sottotono_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/sottotono_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/sottotono_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/sottotono_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/sottotono_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/sottotono_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«In una sola mattina ci hanno rifatto l'immagine di tutta la stagione. Foto vere, zero pose forzate.» — Agriturismo Sottotono",
   },
@@ -167,9 +179,12 @@ const PROJECTS = [
       "Formati 16:9 e 9:16 pronti per social",
     ],
     gallery: [
-      ["assets/projects/mura85_2.webp", "01 · Spazi interni — scatto reale"],
-      ["assets/projects/mura85_3.webp", "02 · Dettagli arredo e luce"],
-      ["assets/projects/mura85_4.webp", "03 · Composizione ambienti"],
+      ["assets/projects/mura85_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/mura85_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/mura85_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/mura85_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/mura85_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/mura85_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«Tutto coerente tra foto e video, consegnato puntuale e pronto da usare subito.» — Le Mura 85",
   },
@@ -201,9 +216,12 @@ const PROJECTS = [
       "Consegna lampo in 7 giorni",
     ],
     gallery: [
-      ["assets/projects/versilia_2.webp", "01 · Azione in mare — scatto reale"],
-      ["assets/projects/versilia_3.webp", "02 · Corsi e attrezzatura"],
-      ["assets/projects/versilia_4.webp", "03 · Luce estiva in Versilia"],
+      ["assets/projects/versilia_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/versilia_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/versilia_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/versilia_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/versilia_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/versilia_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«I reel hanno fatto il triplo delle visualizzazioni solite e riempito i turni di luglio.» — Versilia Watersport",
   },,
@@ -235,9 +253,12 @@ const PROJECTS = [
       "Tagli pronti per profilo, banner e sito web",
     ],
     gallery: [
-      ["assets/projects/nocentini_1.webp", "01 · Ritratto personal branding — scatto reale"],
-      ["assets/projects/nocentini_2.webp", "02 · Ambiente lavoro e naturalezza"],
-      ["assets/projects/nocentini_3.webp", "03 · Dettagli e comunicazione visiva"],
+      ["assets/projects/nocentini_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/nocentini_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/nocentini_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/nocentini_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/nocentini_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/nocentini_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«Foto e video finalmente naturali che mi rappresentano davvero online.» — Francesco Nocentini",
   },
@@ -269,9 +290,12 @@ const PROJECTS = [
       "Versioni leggere pronte per sito e social",
     ],
     gallery: [
-      ["assets/projects/foglietta_1.webp", "01 · Opera d'arte — scatto reale"],
-      ["assets/projects/foglietta_2.webp", "02 · Dettaglio texture e luce"],
-      ["assets/projects/foglietta_3.webp", "03 · Inquadratura da catalogo"],
+      ["assets/projects/foglietta_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/foglietta_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/foglietta_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/foglietta_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/foglietta_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/foglietta_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«Fedeltà cromatica impeccabile: le opere rendono in foto esattamente come dal vivo.» — Gianluca Foglietta",
   },
@@ -303,9 +327,12 @@ const PROJECTS = [
       "Consegna in 7 giorni lavorativi",
     ],
     gallery: [
-      ["assets/projects/zei_1.webp", "01 · Ritratto professionale — scatto reale"],
-      ["assets/projects/zei_2.webp", "02 · Ambiente studio e consulenza"],
-      ["assets/projects/zei_3.webp", "03 · Dettagli e comunicazione empatica"],
+      ["assets/projects/zei_full_1.webp", "01 · Scatto reale del progetto"],
+      ["assets/projects/zei_full_2.webp", "02 · Scatto reale del progetto"],
+      ["assets/projects/zei_full_3.webp", "03 · Scatto reale del progetto"],
+      ["assets/projects/zei_full_4.webp", "04 · Scatto reale del progetto"],
+      ["assets/projects/zei_full_5.webp", "05 · Scatto reale del progetto"],
+      ["assets/projects/zei_full_6.webp", "06 · Scatto reale del progetto"]
     ],
     quote: "«Mi sono sentito subito a mio agio e le foto fanno tutta la differenza sul mio profilo professionale.» — Samuele Zei",
   }
@@ -389,10 +416,13 @@ function openProjectPopup(index) {
     .map(d => `<li style="padding:10px 12px;border-radius:10px;background:var(--bg-subtle);border:1px solid var(--border-subtle);font-size:12.5px;">${d}</li>`)
     .join("");
 
-  const galHtml = p.gallery.map(([src, cap]) => `<div class="pm-gal-card"><img src="${src}" alt="${cap}" loading="lazy" /><span>${cap}</span></div>`).join("");
+  const galHtml = p.gallery.map(([src, cap]) => `<div class="pm-gal-card" onclick="openLightbox('${src}', '${cap}')" style="cursor:zoom-in;"><img src="${src}" alt="${cap}" loading="lazy" /><span>${cap}</span></div>`).join("");
+  const ovHtml = p.gallery.slice(0, 3).map(([src, cap]) => `<div class="pm-gal-card" onclick="openLightbox('${src}', '${cap}')" style="cursor:zoom-in;"><img src="${src}" alt="${cap}" loading="lazy" /><span>${cap}</span></div>`).join("");
   document.getElementById("pmGallery").innerHTML = galHtml;
   const ovGal = document.getElementById("pmOverviewGallery");
-  if (ovGal) ovGal.innerHTML = galHtml;
+  if (ovGal) ovGal.innerHTML = ovHtml;
+  const galTabBtn = document.querySelector('.pm-tab[data-tab="gallery"]');
+  if (galTabBtn) galTabBtn.textContent = `Galleria Foto (${p.gallery.length})`;
 
   const previewWrap = document.getElementById("pmPreviewWrap");
   if (p.liveUrl) {
@@ -425,7 +455,21 @@ function openProjectPopup(index) {
   document.body.style.overflow = "hidden";
 }
 
+function openLightbox(src, cap) {
+  const lb = document.getElementById("imgLightbox");
+  if (!lb) return;
+  document.getElementById("lbImg").src = src;
+  document.getElementById("lbCap").textContent = cap || "";
+  lb.classList.add("open");
+}
+
+function closeLightbox() {
+  const lb = document.getElementById("imgLightbox");
+  if (lb) lb.classList.remove("open");
+}
+
 function closeModals() {
+  closeLightbox();
   document.querySelectorAll(".modal-backdrop").forEach(m => m.classList.remove("open"));
   document.body.style.overflow = "";
 }
@@ -594,6 +638,16 @@ function mountSharedModals() {
         <span>Ti servono entrambi o preferisci una call di 15 min?</span>
         <strong>Prenota call →</strong>
       </a>
+    </div>
+  </div>
+
+  <div id="imgLightbox" class="modal-backdrop" style="z-index:160;" onclick="closeLightbox()">
+    <div style="max-width:92vw;max-height:90dvh;display:flex;flex-direction:column;align-items:center;gap:10px;" onclick="event.stopPropagation()">
+      <img id="lbImg" src="" alt="" style="max-width:92vw;max-height:82dvh;border-radius:14px;object-fit:contain;box-shadow:0 24px 64px rgba(0,0,0,.5);" />
+      <div style="display:flex;align-items:center;gap:16px;color:#fff;font-size:13px;">
+        <span id="lbCap"></span>
+        <button onclick="closeLightbox()" style="padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;font-weight:600;">Chiudi ×</button>
+      </div>
     </div>
   </div>
 
