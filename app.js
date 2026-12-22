@@ -361,8 +361,11 @@ function openProjectPopup(index) {
   const modal = document.getElementById("projectModal");
   if (!modal) return;
 
-  document.getElementById("pmTitle").textContent = `${p.title} · ${p.tag}`;
+  document.getElementById("pmTag").textContent = `Caso studio 0${currentProjectIndex + 1} / 0${PROJECTS.length} · ${p.tag}`;
+  document.getElementById("pmTitle").textContent = p.title;
+  document.getElementById("pmLoc").textContent = p.loc;
   document.getElementById("pmBrief").textContent = p.brief;
+  document.getElementById("pmQuote").textContent = p.quote;
 
   const liveBtn = document.getElementById("pmLiveBtn");
   if (p.liveUrl) {
@@ -372,15 +375,52 @@ function openProjectPopup(index) {
     liveBtn.style.display = "none";
   }
 
-  document.getElementById("pmGallery").innerHTML = p.gallery
-    .map(([src, cap]) => `<div class="pm-gal-card"><img src="${src}" alt="${cap}" loading="lazy" /><span>${cap}</span></div>`)
+  document.getElementById("pmCfgBtn").href = `configura.html?servizio=${p.cfgParam}`;
+
+  document.getElementById("pmKpis").innerHTML = p.kpis
+    .map(([val, lbl]) => `<div class="pm-kpi"><strong>${val}</strong><span>${lbl}</span></div>`)
     .join("");
+
+  document.getElementById("pmSteps").innerHTML = p.steps
+    .map(([title, desc]) => `<div class="pm-step"><span class="pm-step-num">${title.split("·")[0]}</span><h4>${title.split("·")[1] || title}</h4><p>${desc}</p></div>`)
+    .join("");
+
+  document.getElementById("pmDeliv").innerHTML = p.deliverables
+    .map(d => `<li style="padding:10px 12px;border-radius:10px;background:var(--bg-subtle);border:1px solid var(--border-subtle);font-size:12.5px;">${d}</li>`)
+    .join("");
+
+  const galHtml = p.gallery.map(([src, cap]) => `<div class="pm-gal-card"><img src="${src}" alt="${cap}" loading="lazy" /><span>${cap}</span></div>`).join("");
+  document.getElementById("pmGallery").innerHTML = galHtml;
+  const ovGal = document.getElementById("pmOverviewGallery");
+  if (ovGal) ovGal.innerHTML = galHtml;
+
+  const previewWrap = document.getElementById("pmPreviewWrap");
+  if (p.liveUrl) {
+    previewWrap.innerHTML = `
+      <div class="pm-browser">
+        <div class="pm-browser-bar">
+          <span>● ● ● &nbsp; https://${p.liveDomain}</span>
+          <a href="${p.liveUrl}" target="_blank" style="color:var(--text-primary);font-weight:600;">Apri sito live ↗</a>
+        </div>
+        <img src="${p.img}" alt="Anteprima ${p.title}" style="width:100%;aspect-ratio:16/9;object-fit:cover;" />
+      </div>`;
+  } else {
+    previewWrap.innerHTML = `
+      <div style="border-radius:14px;overflow:hidden;background:#0A0A0A;color:#fff;position:relative;">
+        <img src="${p.img}" alt="Anteprima video ${p.title}" style="width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.5;" />
+        <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center;">
+          <a class="btn btn-white" href="configura.html?servizio=${p.cfgParam}">▶ Richiedi showreel completo</a>
+          <span style="font-size:12px;color:#D4D4D8;">Include tagli 16:9 per sito web e 9:16 per Instagram e LinkedIn</span>
+        </div>
+      </div>`;
+  }
 
   const prev = PROJECTS[(currentProjectIndex - 1 + PROJECTS.length) % PROJECTS.length];
   const next = PROJECTS[(currentProjectIndex + 1) % PROJECTS.length];
   document.getElementById("pmPrev").textContent = `← ${prev.title}`;
   document.getElementById("pmNext").textContent = `${next.title} →`;
 
+  switchPmTab("overview");
   modal.classList.add("open");
   document.body.style.overflow = "hidden";
 }
@@ -557,26 +597,57 @@ function mountSharedModals() {
     </div>
   </div>
 
-  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Dettaglio progetto">
+  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Dettaglio caso studio">
     <div class="modal-box">
-      <div class="modal-top" style="align-items:center;">
-        <h3 id="pmTitle" style="font-size:22px;letter-spacing:-.025em;">Progetto</h3>
-        <div style="display:flex;gap:10px;align-items:center;">
+      <div class="modal-top">
+        <div>
+          <span id="pmTag" class="kicker">Caso studio</span>
+          <h3 id="pmTitle" style="font-size:24px;">Progetto</h3>
+          <p id="pmLoc" style="font-size:13px;color:var(--text-muted);"></p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           <a id="pmLiveBtn" class="btn btn-dark" href="#" target="_blank">Visita il sito live ↗</a>
           <button class="modal-close" onclick="closeModals()" aria-label="Chiudi">×</button>
         </div>
       </div>
 
-      <div class="modal-brief" style="border-left:none;">
-        <span style="display:block;font-size:10.5px;font-weight:600;letter-spacing:.08em;color:var(--text-muted);margin-bottom:6px;">COSA CI È STATO RICHIESTO</span>
-        <p id="pmBrief" style="font-size:13.5px;color:var(--text-secondary);line-height:1.6;"></p>
+      <div id="pmKpis" class="pm-kpis"></div>
+
+      <div class="pm-tabs" role="tablist">
+        <button class="pm-tab active" data-tab="overview" onclick="switchPmTab('overview')">Panoramica &amp; Processo</button>
+        <button class="pm-tab" data-tab="gallery" onclick="switchPmTab('gallery')">Galleria Foto (3)</button>
+        <button class="pm-tab" data-tab="preview" onclick="switchPmTab('preview')">Anteprima Sito / Video</button>
       </div>
 
-      <div id="pmGallery" class="pm-gallery"></div>
+      <div class="pm-panel active" data-panel="overview">
+        <div id="pmOverviewGallery" class="pm-gallery"></div>
+        <div class="modal-brief">
+          <span class="kicker">01 · Cosa ci è stato richiesto</span>
+          <p id="pmBrief" style="font-size:13.5px;color:var(--text-secondary);line-height:1.65;"></p>
+        </div>
+        <div>
+          <span class="kicker">02 · Come abbiamo lavorato</span>
+          <div id="pmSteps" class="pm-steps"></div>
+        </div>
+        <div>
+          <span class="kicker">03 · Deliverable consegnati</span>
+          <ul id="pmDeliv" style="list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;"></ul>
+        </div>
+        <div id="pmQuote" class="pm-quote"></div>
+      </div>
 
-      <div class="modal-foot" style="border-top:none;padding-top:4px;">
-        <button id="pmPrev" onclick="openProjectPopup(currentProjectIndex - 1)" style="font-size:13px;font-weight:500;color:var(--text-muted);">← Precedente</button>
-        <button id="pmNext" onclick="openProjectPopup(currentProjectIndex + 1)" style="font-size:13px;font-weight:600;color:var(--text-primary);">Successivo →</button>
+      <div class="pm-panel" data-panel="gallery">
+        <div id="pmGallery" class="pm-gallery"></div>
+      </div>
+
+      <div class="pm-panel" data-panel="preview">
+        <div id="pmPreviewWrap"></div>
+      </div>
+
+      <div class="modal-foot">
+        <button id="pmPrev" class="btn btn-outline" onclick="openProjectPopup(currentProjectIndex - 1)">← Precedente</button>
+        <a id="pmCfgBtn" class="btn btn-dark" href="configura.html">✦ Voglio un progetto simile</a>
+        <button id="pmNext" class="btn btn-outline" onclick="openProjectPopup(currentProjectIndex + 1)">Successivo →</button>
       </div>
     </div>
   </div>`;
