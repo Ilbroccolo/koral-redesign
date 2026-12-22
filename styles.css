@@ -313,3 +313,6 @@ tbody td:first-child { text-align: left; font-weight: 600; color: var(--text-pri
 .srv-plus { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--border-subtle); background: var(--bg-subtle); display: grid; place-items: center; font-size: 18px; transition: all .18s ease; }
 .srv-plus:hover { background: var(--bg-btn-dark); color: var(--text-inverse); border-color: var(--bg-btn-dark); }
 .srv-note { font-size: 12.5px; line-height: 1.6; color: var(--text-secondary); }
+
+.cfg-options-auto { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; }
+.cfg-subnote { font-size: 11.5px; color: var(--text-muted); padding: 10px 12px; border-radius: 8px; background: var(--bg-page); border: 1px dashed var(--border-dashed); line-height: 1.5; }

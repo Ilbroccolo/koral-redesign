@@ -493,11 +493,11 @@ function filterProjects(cat, btn) {
 }
 
 // Configurator (Zero Math Bugs)
-const cfgState = { foto: 390, video: 350, sito: 2490, rottama: true, trasferta: 0 };
+const cfgState = { foto: 390, video: 350, sito: 2490, rottama: true, logo: false, trasferta: 0 };
 
 function selectCfg(group, netVal, btn) {
   cfgState[group] = netVal;
-  btn.closest(".cfg-options").querySelectorAll(".cfg-opt").forEach(o => o.classList.remove("selected"));
+  btn.closest(".cfg-options, .cfg-options-auto").querySelectorAll(".cfg-opt").forEach(o => o.classList.remove("selected"));
   btn.classList.add("selected");
   recalcConfigurator();
 }
@@ -505,6 +505,12 @@ function selectCfg(group, netVal, btn) {
 function toggleTrasferta(btn) {
   cfgState.trasferta = cfgState.trasferta === 0 ? 190 : 0;
   btn.classList.toggle("selected", cfgState.trasferta > 0);
+  recalcConfigurator();
+}
+
+function toggleLogo(btn) {
+  cfgState.logo = !cfgState.logo;
+  btn.classList.toggle("selected", cfgState.logo);
   recalcConfigurator();
 }
 
@@ -518,11 +524,14 @@ function recalcConfigurator() {
   const sumBox = document.getElementById("cfgLines");
   if (!sumBox) return;
   const line = (net) => ivaInclusa ? Math.round(net * 1.22) : net;
+  const fotoNames = { 390: "Fotografia (1 ora)", 490: "Fotografia (2 ore)", 690: "Fotografia (4 ore)", 1290: "Fotografia (8 ore)" };
+  const videoNames = { 350: "Video Personal (1–3)", 490: "Video Business (5–8)", 1290: "Video PRO+ (8 ore)" };
   const items = [];
-  if (cfgState.foto > 0) items.push({ name: "Fotografia", val: line(cfgState.foto) });
-  if (cfgState.video > 0) items.push({ name: "Video & Reel", val: line(cfgState.video) });
-  if (cfgState.sito > 0) items.push({ name: cfgState.sito > 3000 ? "E-commerce Kommerce" : "Sito Web Completo", val: line(cfgState.sito) });
-  if (cfgState.trasferta > 0) items.push({ name: "Trasferta fuori raggio 1h", val: line(cfgState.trasferta) });
+  if (cfgState.foto > 0) items.push({ name: fotoNames[cfgState.foto] || "Fotografia", val: line(cfgState.foto) });
+  if (cfgState.video > 0) items.push({ name: videoNames[cfgState.video] || "Video & Reel", val: line(cfgState.video) });
+  if (cfgState.sito > 0) items.push({ name: cfgState.sito > 3000 ? "E-commerce Kommerce" : "Sito Web Kontent", val: line(cfgState.sito) });
+  if (cfgState.logo) items.push({ name: "Creazione Logo", val: line(590) });
+  if (cfgState.trasferta > 0) items.push({ name: cfgState.trasferta > 250 ? "Trasferta (2–3h)" : "Trasferta (1–2h)", val: line(cfgState.trasferta) });
 
   const subtotal = items.reduce((acc, x) => acc + x.val, 0);
   const activeServices = (cfgState.foto > 0 ? 1 : 0) + (cfgState.video > 0 ? 1 : 0) + (cfgState.sito > 0 ? 1 : 0);
@@ -541,6 +550,20 @@ function recalcConfigurator() {
   sumBox.innerHTML = html;
   document.getElementById("cfgTotalLabel").textContent = ivaInclusa ? "Totale finale (IVA inclusa)" : "Totale finale (+ IVA)";
   document.getElementById("cfgTotalVal").textContent = "€" + total.toLocaleString("it-IT");
+
+  const canoneNote = document.getElementById("cfgCanoneNote");
+  if (canoneNote) {
+    if (cfgState.sito > 0) {
+      const isShop = cfgState.sito > 3000;
+      const baseM = line(isShop ? 49 : 39);
+      const careM = line(isShop ? 159 : 109);
+      const lbl = ivaInclusa ? "IVA incl." : "+ IVA";
+      canoneNote.style.display = "block";
+      canoneNote.innerHTML = `<strong>Canone piattaforma:</strong> 1° anno incluso. Dal 2° anno Base €${baseM}/mese o Care €${careM}/mese (${lbl}).`;
+    } else {
+      canoneNote.style.display = "none";
+    }
+  }
 
   const waLink = document.getElementById("cfgWaSend");
   if (waLink) {
