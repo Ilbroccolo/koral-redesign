@@ -381,3 +381,93 @@ a:focus-visible, button:focus-visible, input:focus-visible, [tabindex="0"]:focus
 .legal-card p, .legal-card li { font-size: 13.5px; line-height: 1.65; color: var(--text-secondary); }
 .legal-card ul { padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
 .ai-badge { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: var(--text-muted); border: 1px solid var(--border-subtle); padding: 3px 9px; border-radius: 999px; }
+
+/* ==========================================================================
+   LIVING CLIENT MOSAIC HERO (Calm Infinite Loop + Hover Expand + Pause)
+   ========================================================================== */
+.mosaic-wrap {
+  width: 100%;
+  overflow: hidden;
+  padding: 18px 0 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+}
+.mosaic-row {
+  display: flex;
+  gap: 14px;
+  width: max-content;
+  will-change: transform;
+  padding: 8px 0;
+}
+.mosaic-row.dir-left  { animation: mosaicLeft 58s linear infinite; }
+.mosaic-row.dir-right { animation: mosaicRight 66s linear infinite; }
+.mosaic-row:hover { animation-play-state: paused; }
+.mosaic-row:hover .mosaic-tile:not(:hover) { opacity: .62; filter: grayscale(20%); }
+
+@keyframes mosaicLeft  { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes mosaicRight { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+
+.mosaic-tile {
+  position: relative;
+  height: 230px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s ease, opacity .25s ease, filter .25s ease;
+}
+.mosaic-tile.w-wide { width: 370px; }
+.mosaic-tile.w-med  { width: 290px; }
+.mosaic-tile.w-sq   { width: 240px; }
+
+.mosaic-tile:hover, .mosaic-tile:focus-visible {
+  transform: scale(1.065);
+  z-index: 20;
+  box-shadow: 0 22px 46px -8px rgba(0, 0, 0, .24);
+  opacity: 1 !important;
+  filter: none !important;
+}
+.mosaic-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+.mosaic-tile:hover img { transform: scale(1.04); }
+.mosaic-cap {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(10, 10, 12, .74);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  font-size: 11.5px;
+  font-weight: 500;
+  opacity: .88;
+  transition: opacity .2s ease, transform .25s ease;
+}
+.mosaic-tile:hover .mosaic-cap { opacity: 1; transform: translateY(-2px); }
+.mosaic-cap span { color: #D4D4D8; font-weight: 400; font-size: 11px; }
+
+@media (max-width: 640px) {
+  .mosaic-tile { height: 175px; }
+  .mosaic-tile.w-wide { width: 260px; }
+  .mosaic-tile.w-med  { width: 215px; }
+  .mosaic-tile.w-sq   { width: 185px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mosaic-row.dir-left, .mosaic-row.dir-right { animation: none; }
+}

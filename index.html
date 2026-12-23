@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Foto, video e siti web per chi ci mette la faccia | KORAL</title>
-  <link rel="stylesheet" href="styles.css?v=20261222e" />
+  <link rel="stylesheet" href="styles.css?v=20261223" />
 </head>
 <body>
 <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
@@ -41,29 +41,41 @@
 
 <section class="hero-editorial">
   <div class="container">
-    <div class="hero-center reveal">
+    <div class="hero-center reveal" style="margin-bottom:28px;">
       <span class="pill-tag">Studio a Livorno · Operativi in Toscana e Centro-Nord</span>
       <h1>Foto, video e siti web per chi ci mette la faccia.</h1>
-      <p class="lead">Lavori direttamente con noi due e il nostro team — nessun commerciale, nessun carosello infinito. Prezzi chiari IVA inclusa e consegna stimata in 7–10 giorni lavorativi.</p>
+      <p class="lead">Ogni tassello qui sotto è una persona e un'attività reale che abbiamo aiutato a raccontarsi. Passaci sopra per fermarlo o clicca per aprire la sua storia.</p>
       <div class="hero-ctas" style="justify-content:center;">
         <a class="btn btn-dark" href="configura.html">✦ Configura il preventivo</a>
         <a class="btn btn-outline" href="progetti.html">Esplora i 9 progetti reali →</a>
         <a class="btn btn-outline" href="call-conoscitiva.html">Call 15 min</a>
       </div>
     </div>
-    <div class="hero-showcase reveal delay-1">
-      <div class="hero-tile main" onclick="openProjectPopup(0)">
-        <img src="assets/projects/londi_full_1.webp" alt="Londi Arredamenti — Showroom" />
-        <span class="hero-tile-cap">Londi Arredamenti · Foto, Video &amp; Sito ↗</span>
-      </div>
-      <div class="hero-tile" onclick="openProjectPopup(1)">
-        <img src="assets/projects/hotel_full_1.webp" alt="Hotel Massimo" />
-        <span class="hero-tile-cap">Hotel Massimo · Foto &amp; Sito ↗</span>
-      </div>
-      <div class="hero-tile" onclick="openProjectPopup(2)">
-        <img src="assets/projects/calamai_full_1.webp" alt="Orologi Calamai" />
-        <span class="hero-tile-cap">Orologi Calamai · Still Life ↗</span>
-      </div>
+  </div>
+  <div class="mosaic-wrap reveal delay-1" aria-label="Mosaico dei progetti realizzati per i clienti Koral">
+    <div class="mosaic-row dir-left">
+      <div class="mosaic-tile w-wide" tabindex="0" role="button" onclick="openProjectPopup(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(0);}"><img src="assets/projects/londi_full_1.webp" alt="Londi Arredamenti — Foto · Video · Sito" /><div class="mosaic-cap"><strong>Londi Arredamenti</strong><span>Foto · Video · Sito ↗</span></div></div>
+      <div class="mosaic-tile w-med" tabindex="0" role="button" onclick="openProjectPopup(1)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(1);}"><img src="assets/projects/hotel_full_1.webp" alt="Hotel Massimo — Foto · Sito" /><div class="mosaic-cap"><strong>Hotel Massimo</strong><span>Foto · Sito ↗</span></div></div>
+      <div class="mosaic-tile w-sq" tabindex="0" role="button" onclick="openProjectPopup(2)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(2);}"><img src="assets/projects/calamai_full_1.webp" alt="Orologi Calamai — Still Life" /><div class="mosaic-cap"><strong>Orologi Calamai</strong><span>Still Life ↗</span></div></div>
+      <div class="mosaic-tile w-med" tabindex="0" role="button" onclick="openProjectPopup(6)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(6);}"><img src="assets/projects/nocentini_full_1.webp" alt="Francesco Nocentini — Personal Branding" /><div class="mosaic-cap"><strong>Francesco Nocentini</strong><span>Personal Branding ↗</span></div></div>
+      <div class="mosaic-tile w-wide" tabindex="0" role="button" onclick="openProjectPopup(3)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(3);}"><img src="assets/projects/sottotono_full_1.webp" alt="Agriturismo Sottotono — Fotografia" /><div class="mosaic-cap"><strong>Agriturismo Sottotono</strong><span>Fotografia ↗</span></div></div>
+      <div class="mosaic-tile w-wide" tabindex="0" role="button" onclick="openProjectPopup(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(0);}"><img src="assets/projects/londi_full_1.webp" alt="Londi Arredamenti — Foto · Video · Sito" /><div class="mosaic-cap"><strong>Londi Arredamenti</strong><span>Foto · Video · Sito ↗</span></div></div>
+      <div class="mosaic-tile w-med" tabindex="0" role="button" onclick="openProjectPopup(1)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(1);}"><img src="assets/projects/hotel_full_1.webp" alt="Hotel Massimo — Foto · Sito" /><div class="mosaic-cap"><strong>Hotel Massimo</strong><span>Foto · Sito ↗</span></div></div>
+      <div class="mosaic-tile w-sq" tabindex="0" role="button" onclick="openProjectPopup(2)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(2);}"><img src="assets/projects/calamai_full_1.webp" alt="Orologi Calamai — Still Life" /><div class="mosaic-cap"><strong>Orologi Calamai</strong><span>Still Life ↗</span></div></div>
+      <div class="mosaic-tile w-med" tabindex="0" role="button" onclick="openProjectPopup(6)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(6);}"><img src="assets/projects/nocentini_full_1.webp" alt="Francesco Nocentini — Personal Branding" /><div class="mosaic-cap"><strong>Francesco Nocentini</strong><span>Personal Branding ↗</span></div></div>
+      <div class="mosaic-tile w-wide" tabindex="0" role="button" onclick="openProjectPopup(3)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(3);}"><img src="assets/projects/sottotono_full_1.webp" alt="Agriturismo Sottotono — Fotografia" /><div class="mosaic-cap"><strong>Agriturismo Sottotono</strong><span>Fotografia ↗</span></div></div>
+    </div>
+    <div class="mosaic-row dir-right">
+      <div class="mosaic-tile w-med" tabindex="0" role="button" onclick="openProjectPopup(4)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(4);}"><img src="assets/projects/mura85_full_1.webp" alt="Le Mura 85 — Video · Foto" /><div class="mosaic-cap"><strong>Le Mura 85</strong><span>Video · Foto ↗</span></div></div>
+      <div class="mosaic-tile w-wide" tabindex="0" role="button" onclick="openProjectPopup(5)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(5);}"><img src="assets/projects/versilia_full_1.webp" alt="Versilia Watersport — Reel · Azione" /><div class="mosaic-cap"><strong>Versilia Watersport</strong><span>Reel · Azione ↗</span></div></div>
+      <div class="mosaic-tile w-sq" tabindex="0" role="button" onclick="openProjectPopup(7)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(7);}"><img src="assets/projects/foglietta_full_1.webp" alt="Gianluca Foglietta — Opere d'Arte" /><div class="mosaic-cap"><strong>Gianluca Foglietta</strong><span>Opere d'Arte ↗</span></div></div>
+      <div class="mosaic-tile w-med" tabindex="0" role="button" onclick="openProjectPopup(8)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(8);}"><img src="assets/projects/zei_full_1.webp" alt="Samuele Zei — Ritratti Studio" /><div class="mosaic-cap"><strong>Samuele Zei</strong><span>Ritratti Studio ↗</span></div></div>
+      <div class="mosaic-tile w-wide" tabindex="0" role="button" onclick="openProjectPopup(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(0);}"><img src="assets/projects/londi_full_2.webp" alt="Londi Arredamenti — Showroom" /><div class="mosaic-cap"><strong>Londi Arredamenti</strong><span>Showroom ↗</span></div></div>
+      <div class="mosaic-tile w-med" tabindex="0" role="button" onclick="openProjectPopup(4)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(4);}"><img src="assets/projects/mura85_full_1.webp" alt="Le Mura 85 — Video · Foto" /><div class="mosaic-cap"><strong>Le Mura 85</strong><span>Video · Foto ↗</span></div></div>
+      <div class="mosaic-tile w-wide" tabindex="0" role="button" onclick="openProjectPopup(5)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(5);}"><img src="assets/projects/versilia_full_1.webp" alt="Versilia Watersport — Reel · Azione" /><div class="mosaic-cap"><strong>Versilia Watersport</strong><span>Reel · Azione ↗</span></div></div>
+      <div class="mosaic-tile w-sq" tabindex="0" role="button" onclick="openProjectPopup(7)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(7);}"><img src="assets/projects/foglietta_full_1.webp" alt="Gianluca Foglietta — Opere d'Arte" /><div class="mosaic-cap"><strong>Gianluca Foglietta</strong><span>Opere d'Arte ↗</span></div></div>
+      <div class="mosaic-tile w-med" tabindex="0" role="button" onclick="openProjectPopup(8)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(8);}"><img src="assets/projects/zei_full_1.webp" alt="Samuele Zei — Ritratti Studio" /><div class="mosaic-cap"><strong>Samuele Zei</strong><span>Ritratti Studio ↗</span></div></div>
+      <div class="mosaic-tile w-wide" tabindex="0" role="button" onclick="openProjectPopup(0)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectPopup(0);}"><img src="assets/projects/londi_full_2.webp" alt="Londi Arredamenti — Showroom" /><div class="mosaic-cap"><strong>Londi Arredamenti</strong><span>Showroom ↗</span></div></div>
     </div>
   </div>
 </section>
@@ -445,6 +457,6 @@
     <div class="watermark" aria-hidden="true">KORAL</div>
   </div>
 </div>
-<script src="app.js?v=20261222e"></script>
+<script src="app.js?v=20261223"></script>
 </body>
 </html>
